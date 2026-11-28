@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-28 21:45",
+  "updated_at": "2026-11-29 05:46",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 89,
-    "ng_keyword_count": 2,
-    "total_excluded": 91
+    "closed_count": 93,
+    "ng_keyword_count": 0,
+    "total_excluded": 93
   },
   "password_required": false,
   "password_hash": "",
@@ -3684,7 +3684,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-28 21:46",
+      "posted_at": "2026-11-29 05:46",
       "match_score": 94,
       "tags": [
         "単価2万+",
@@ -3738,9 +3738,9 @@
       "reward_max": 50000,
       "reward_label": "30,000円 〜 50,000円",
       "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "proposals": 3,
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-28 21:33",
       "match_score": 94,
@@ -4291,8 +4291,8 @@
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
       "proposals": 8,
-      "days_left": 2,
-      "deadline_label": "残り2日",
+      "days_left": 1,
+      "deadline_label": "残り1日",
       "is_closed": false,
       "posted_at": "2026-11-17 09:02",
       "match_score": 88,
