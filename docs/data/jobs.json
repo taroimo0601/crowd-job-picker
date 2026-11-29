@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29 21:59",
+  "updated_at": "2026-11-30 06:15",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 91,
+    "closed_count": 93,
     "ng_keyword_count": 0,
-    "total_excluded": 91
+    "total_excluded": 93
   },
   "password_required": false,
   "password_hash": "",
@@ -888,8 +888,8 @@
       "reward_label": "50,000円 〜 100,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-29 11:42",
       "match_score": 99,
@@ -2922,6 +2922,33 @@
       ]
     },
     {
+      "id": "mw_39402",
+      "platform": "mamaworks",
+      "platform_name": "ママワークス",
+      "title": "動画編集 / 業務委託 【未経験OK】SNS動画編集スタッフ募集｜在宅OK・サポート充実 Media Links株式会社 【仕事の内容】 はじめまして、Media Lin",
+      "url": "https://mamaworks.jp/job/39402",
+      "description": "動画編集 / 業務委託 【未経験OK】SNS動画編集スタッフ募集｜在宅OK・サポート充実 Media Links株式会社 【仕事の内容】 はじめまして、Media Links株式会社です。 わたしたちは、SNSを活用したSNSアフィリエイト事業・運用代行事業を行っております。独自の運用ノウハウと分析力を強みに、企業や個人のSNS成長をサポートしています。 このたび業務拡大に伴い、SNS動画編集のお仕事をお手伝いいただける方を募集していま",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 50000,
+      "reward_label": "50,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "募集中",
+      "posted_at": "2026-11-30 06:15",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13552909",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4440,6 +4467,33 @@
       ]
     },
     {
+      "id": "cw_13631226",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "Youtubeチャンネルディレクター【毎月固定・リモート・インセンティブあり】",
+      "url": "https://crowdworks.jp/public/jobs/13631226",
+      "description": "【 依頼内容・作業ボリューム 】 弊社Youtubeチャンネルのディレクションを行っていただける方を探しています。 月10～15本程度、一本10分程度の動画になります。 ①調査：類似チャンネルなどを調査し、動画のテーマを選定...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 82500,
+      "reward_max": 82500,
+      "reward_label": "82,500円",
+      "is_unspecified": false,
+      "proposals": 17,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-11-29 22:43",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13573681",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4932,9 +4986,9 @@
       "reward_max": 100000,
       "reward_label": "50,000円 〜 100,000円",
       "is_unspecified": false,
-      "proposals": 21,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "proposals": 23,
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-29 10:07",
       "match_score": 88,
@@ -5879,64 +5933,6 @@
       "tags": [
         "単価2万+",
         "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13588360",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【※継続あり・初心者OK】 スポーツ系YouTube動画の編集者募集！",
-      "url": "https://crowdworks.jp/public/jobs/13588360",
-      "description": "登録者数3万人のYouTubeチャンネルの動画編集者を募集します！ 安定して継続してお仕事をしたい、そんな方からの応募をお待ちしております。 【お仕事内容】 相撲に関するYouTube動画編集です。 原稿と音声用意して...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 30000,
-      "reward_label": "30,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-11-07 12:30",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13591213",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【急募】YouTube動画編集・サムネイル作成",
-      "url": "https://crowdworks.jp/public/jobs/13591213",
-      "description": "【 概要 】 登録者数50万人のYouTubeチャンネルで使用する動画の編集とサムネイルの作成を募集しております。 【 依頼内容 】 素材20分〜30前後予定。（企画によっては尺が伸びる可能性あり） カット、テロップ、イン...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-11-09 10:28",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "急募"
       ]
     }
   ]
