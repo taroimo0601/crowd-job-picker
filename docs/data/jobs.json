@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 05:46",
+  "updated_at": "2026-11-29 11:51",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 93,
@@ -863,6 +863,35 @@
       "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-11-12 09:59",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13630446",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【女性限定・時給5,000円〜】情報発信系のYouTubeの女性出演者募集｜台本あり・未経験歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13630446",
+      "description": "登録者16万人のYouTubeチャンネルで、継続して出演いただける女性を募集しています！ 日常生活に役立つ情報をお届けしているチャンネルで、新しく「顔」となってくださる方を探しています。単発ではなく、長期的に一緒にチャンネルを育...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-11-29 11:42",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -3684,7 +3713,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-29 05:46",
+      "posted_at": "2026-11-29 11:52",
       "match_score": 94,
       "tags": [
         "単価2万+",
@@ -3713,36 +3742,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-27 08:45",
-      "match_score": 94,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13629806",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【継続案件】YouTube動画編集スタッフ募集｜完全マニュアル完備・経験者歓迎",
-      "url": "https://crowdworks.jp/public/jobs/13629806",
-      "description": "YouTube向けの動画の編集から投稿までをお願いいたします。 作業はすべてマニュアル化しておりますので、基本的にはマニュアルに沿って進めていただくだけです。 作業内容 ・動画素材のダウンロード ・Vrewで文字起こし・カ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "ar_vr",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-28 21:33",
       "match_score": 94,
       "tags": [
         "単価2万+",
@@ -4917,6 +4916,34 @@
       ]
     },
     {
+      "id": "cw_13630349",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【作品重視】YouTube動画編集者募集｜継続で完成尺1分~5,000円／継続依頼",
+      "url": "https://crowdworks.jp/public/jobs/13630349",
+      "description": "音楽系YouTubeチャンネル「BIRDLAND」の動画編集者を募集します。 音楽・カルチャー・ネタを扱う、ネットミームや図解、テンポの良い演出を取り入れたエンタメ系解説動画です。 今後の投稿頻度拡大に向けて、継続的に依頼できる編...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 9,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-11-29 10:07",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
       "id": "lc_vid_05",
       "platform": "lancers",
       "platform_name": "ランサーズ",
@@ -4942,6 +4969,36 @@
       "tags": [
         "単価2万+",
         "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13629806",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【継続案件】YouTube動画編集スタッフ募集｜完全マニュアル完備・経験者歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13629806",
+      "description": "YouTube向けの動画の編集から投稿までをお願いいたします。 作業はすべてマニュアル化しておりますので、基本的にはマニュアルに沿って進めていただくだけです。 作業内容 ・動画素材のダウンロード ・Vrewで文字起こし・カ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "ar_vr",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-11-28 21:33",
+      "match_score": 88,
+      "tags": [
+        "単価2万+",
+        "低倍率",
+        "継続案件"
       ]
     },
     {
@@ -5880,63 +5937,6 @@
         "単価2万+",
         "穴場(応募3件以下)",
         "急募"
-      ]
-    },
-    {
-      "id": "cw_13596292",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【※継続あり・初心者OK】 スポーツ系YouTube動画の編集者募集！",
-      "url": "https://crowdworks.jp/public/jobs/13596292",
-      "description": "登録者数3万人のYouTubeチャンネルの動画編集者を募集します！ 安定して継続してお仕事をしたい、そんな方からの応募をお待ちしております。 【お仕事内容】 相撲に関するYouTube動画編集です。 原稿と音声用意して...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 30000,
-      "reward_label": "30,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-11 11:15",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13601170",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【Instagram演者募集】ショート動画出演（顔出しなし・首から下だけ写します）新しいアカウントの演者になっていただける方",
-      "url": "https://crowdworks.jp/public/jobs/13601170",
-      "description": "【業務内容】 新しく始めるInstagramアカウントで、リールの男性演者を募集します。 こちらで用意した台本をもとに撮影していただきます。 ・リール動画への出演 ・台本をもとに撮影 ・必要に応じた撮り直し ・まとめ撮り ...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_script"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-13 14:57",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
       ]
     }
   ]
