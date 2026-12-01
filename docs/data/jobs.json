@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-30 23:57",
+  "updated_at": "2026-12-01 19:26",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 91,
+    "closed_count": 94,
     "ng_keyword_count": 1,
-    "total_excluded": 92
+    "total_excluded": 95
   },
   "password_required": false,
   "password_hash": "",
@@ -900,6 +900,36 @@
       ]
     },
     {
+      "id": "cw_13633473",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【時給3,000〜5,000円／未経験OK】Instagramリール女性出演者募集｜台本あり・編集不要",
+      "url": "https://crowdworks.jp/public/jobs/13633473",
+      "description": "【時給3,000〜5,000円】Instagramリール女性演者募集｜台本あり・継続案件 ◻︎このお仕事の魅力 【Instagramリールの演者として、継続的にご出演いただけるお仕事です】 事業・SNSアカウントの成...",
+      "category": "video_script",
+      "subcategories": [
+        "video_script",
+        "tiktok_short"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 4000,
+      "reward_max": 5000,
+      "reward_label": "時給 4,000円 〜 5,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-01 10:39",
+      "match_score": 96,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13522159",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -979,6 +1009,35 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-11-27 08:45",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13635220",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月80万〜】 ショート広告動画ディレクターを大募集/ アドアフィ",
+      "url": "https://crowdworks.jp/public/jobs/13635220",
+      "description": "【概要】 本募集は、TikTok・Instagramリール・YouTubeショートなどで配信する、 縦型広告動画の企画・制作を担当する「広告クリエイター」の募集です。 単純に指示された動画を編集するだけではなく、 ・どのような...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "ad_video",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 500000,
+      "reward_max": 1000000,
+      "reward_label": "500,000円 〜 1,000,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-01 16:01",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -1480,6 +1539,34 @@
       "tags": [
         "高単価5万+",
         "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13634954",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月額20万円～/昇給あり】AI・生成AI活用や業務効率化を教える「動画講義の講師」募集！",
+      "url": "https://crowdworks.jp/public/jobs/13634954",
+      "description": "副業向けオンラインスクールで、生成AIの講義をご担当いただける講師の方を募集します。 業務委託契約での、長期のお仕事です。 ▼業務内容 1. 講義動画の制作（月5本） ・Claude Code・Codexなどの生成AIツ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 200000,
+      "reward_label": "200,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 3,
+      "deadline_label": "残り3日",
+      "is_closed": false,
+      "posted_at": "2026-12-01 16:01",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "継続案件"
       ]
     },
     {
@@ -3777,6 +3864,36 @@
       ]
     },
     {
+      "id": "cw_13636058",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【急募】歴史・事件系YouTubeの動画編集【長期可能】",
+      "url": "https://crowdworks.jp/public/jobs/13636058",
+      "description": "【 依頼内容 】 歴史・事件系YouTubeチャンネルの動画の編集業務をお願いいたします。 登録者約10万人規模のチャンネルです。 今回即戦力となっていただける方を探しております。 【チャンネルについて】 歴史や事件...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 1,
+      "deadline_label": "残り1日",
+      "is_closed": false,
+      "posted_at": "2026-12-01 18:57",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件",
+        "急募"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5816,119 +5933,6 @@
       "deadline_label": "残り4日",
       "is_closed": false,
       "posted_at": "2026-11-04 10:45",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13581243",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【動画編集】20代×スキルを身につけて本業へしていきたい方へ(初心者の方も🙆🏻‍♀️)",
-      "url": "https://crowdworks.jp/public/jobs/13581243",
-      "description": "はじめまして！数ある案件の中からご覧いただきありがとうございます。 私たちは、旅行やドライブ、お出かけの魅力を伝えるショート動画コンテンツを一緒に制作・盛り上げてくださるメンバーを募集しています！ ​「好きな旅行やお出かけを仕事に...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-11-04 17:19",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13583230",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "✈️【20代～30代前半・未経験OK！】「この季節におすすめしたい旅行先」をテーマにしたショート動画編集者さんを募集します！",
-      "url": "https://crowdworks.jp/public/jobs/13583230",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、この季節だからこそ訪れてみたい旅行先や、おすすめの観光スポットを紹介するショート動画を編集してくださる方を募集します😊 季節ならではの美しい景色や...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-05 14:45",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13585241",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【Instagram演者募集】ショート動画出演（顔出しなし）",
-      "url": "https://crowdworks.jp/public/jobs/13585241",
-      "description": "【業務内容】 Instagramリールの男性演者を募集します。 こちらで用意した台本をもとに撮影していただきます。 ・リール動画への出演 ・台本をもとに撮影 ・必要に応じた撮り直し ・まとめ撮り 基本的に顔出しな...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_script"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-05 22:04",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13587005",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【NARUTO好き大歓迎！】ショート動画の編集者さんを大募集！早期単価アップあり／ご自身のペースでOK！",
-      "url": "https://crowdworks.jp/public/jobs/13587005",
-      "description": "募集要項をご覧いただきありがとうございます！ 現在は主に、漫画「NARUTO」の考察・解説動画を編集していただける方を大募集中です！ 【当案件の魅力】 ①NARUTO界隈を盛り上げるお仕事 みなさまが作ってくださる動画...",
-      "category": "ar_vr",
-      "subcategories": [
-        "ar_vr",
-        "youtube_video",
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 2,
-      "deadline_label": "残り2日",
-      "is_closed": false,
-      "posted_at": "2026-11-06 16:16",
       "match_score": 88,
       "tags": [
         "単価2万+",
