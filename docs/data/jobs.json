@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01 19:26",
+  "updated_at": "2026-12-02 20:37",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 94,
-    "ng_keyword_count": 1,
-    "total_excluded": 95
+    "closed_count": 91,
+    "ng_keyword_count": 2,
+    "total_excluded": 93
   },
   "password_required": false,
   "password_hash": "",
@@ -635,6 +635,36 @@
       ]
     },
     {
+      "id": "cw_13636697",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【1案件3〜6万円／継続案件あり】美容系YouTubeメディアの女性カメラマン募集！機材貸出可能◎",
+      "url": "https://crowdworks.jp/public/jobs/13636697",
+      "description": "ご覧いただきありがとうございます！ 弊社では密着ドキュメンタリーや、外ロケなどの制作に力を入れており、 一緒に作品を作っていただける女性カメラマンの方を探しております！ 美容が好きな方や、人物の魅力を引き出す映像制作が得...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting",
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 60000,
+      "reward_max": 60000,
+      "reward_label": "60,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 3,
+      "deadline_label": "残り3日",
+      "is_closed": false,
+      "posted_at": "2026-12-02 03:41",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13553175",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1092,6 +1122,33 @@
       "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-11-05 16:03",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13637623",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【獣医師免許をお持ちの方へ】リモート中心で資格を活かす！ペット整体のオンライン講師・動画出演／月30万円～",
+      "url": "https://crowdworks.jp/public/jobs/13637623",
+      "description": "＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 🐾 獣医師資格を活かしながら、 リモート中心の働き方を始めてみませんか？ 「獣医師資格を活かせる仕事を探している」 「動物病院での勤務以外の働き方にも興味...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 300000,
+      "reward_max": 300000,
+      "reward_label": "300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-02 16:02",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -3923,6 +3980,35 @@
       ]
     },
     {
+      "id": "cw_13637529",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【在宅OK】非属人チャンネル編集者募集｜1本2万円～5.6万円【高単価・継続あり】",
+      "url": "https://crowdworks.jp/public/jobs/13637529",
+      "description": "この度は動画制作事業の拡大に伴い、動画編集者の方を募集いたします！ 本件は非属人をメインとした、編集のお仕事になります。 ■こんな方におすすめ ・動画編集者として安定した収入が欲しい方 ・継続案件で収入を上げていきたい方 ...",
+      "category": "video_creation",
+      "subcategories": [
+        "video_creation",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 20000,
+      "reward_max": 50000,
+      "reward_label": "20,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-02 16:02",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13594846",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5849,90 +5935,6 @@
       "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-11-02 19:07",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13578942",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "💕【20代～30代前半・未経験OK！】「気になる人の胃袋を掴む料理」をテーマにしたショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13578942",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、気になる人や大切な人に作ってあげたくなるような、思わず笑顔になる料理を紹介するショート動画を編集してくださる方を募集します😊 特別な日だけでなく、...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-03 15:03",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13580201",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【20代～30代前半・未経験OK！】「なかなか眠れない人におすすめしたい睡眠グッズ」をテーマにしたショート動画編集者さんを募集！",
-      "url": "https://crowdworks.jp/public/jobs/13580201",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、毎日の睡眠時間をより快適に過ごすための、おすすめ睡眠グッズを紹介するショート動画を編集してくださる方を募集します😊 寝る前のリラックスタイムに役立...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-04 10:48",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13580187",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🎉【20代～30代前半・未経験OK！】「パーティーの時におすすめしたい料理」をテーマにしたショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13580187",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、友人や家族とのパーティーで楽しめる、おすすめの料理を紹介するショート動画を編集してくださる方を募集します😊 誕生日やクリスマス、ホームパーティーな...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-04 10:45",
       "match_score": 88,
       "tags": [
         "単価2万+",
