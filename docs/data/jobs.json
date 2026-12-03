@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02 20:37",
+  "updated_at": "2026-12-04 00:40",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 91,
-    "ng_keyword_count": 2,
-    "total_excluded": 93
+    "closed_count": 89,
+    "ng_keyword_count": 1,
+    "total_excluded": 90
   },
   "password_required": false,
   "password_hash": "",
@@ -460,6 +460,36 @@
       ]
     },
     {
+      "id": "cw_13640647",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【急募/継続有】社員の1日密着動画・インタビュー動画の撮影・編集募集！",
+      "url": "https://crowdworks.jp/public/jobs/13640647",
+      "description": "１. 案件概要、制作意図 弊社のYouTubeや採用広報に活用するため、社員の1日に密着した動画および社員インタビュー動画の撮影をしていただける方を募集いたします。 実際の業務風景や社員の人柄、職場の雰囲気、仕事のやりがいなどを伝...",
+      "category": "corporate_pr",
+      "subcategories": [
+        "corporate_pr",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 110000,
+      "reward_max": 110000,
+      "reward_label": "110,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 4,
+      "deadline_label": "残り4日",
+      "is_closed": false,
+      "posted_at": "2026-12-03 18:43",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件",
+        "急募"
+      ]
+    },
+    {
       "id": "cw_13552358",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -653,8 +683,8 @@
       "reward_label": "60,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 3,
-      "deadline_label": "残り3日",
+      "days_left": 1,
+      "deadline_label": "残り1日",
       "is_closed": false,
       "posted_at": "2026-12-02 03:41",
       "match_score": 99,
@@ -981,6 +1011,36 @@
       "deadline_label": "残り1日",
       "is_closed": false,
       "posted_at": "2026-11-09 19:55",
+      "match_score": 96,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13638244",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【報酬1.5万円〜／継続依頼あり】YouTube撮影のカメラアシスタント募集｜未経験歓迎／ディレクター目指したい方も",
+      "url": "https://crowdworks.jp/public/jobs/13638244",
+      "description": "YouTube動画制作を行うチームの 撮影のカメラアシスタント業務 を担当いただける方を募集します。 撮影現場での補助作業や、機材準備などのサポートを中心とした業務です。 未経験の方でも、丁寧なレクチャーのもとで取り組んでいただけ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_creation"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 3000,
+      "reward_label": "時給 2,000円 〜 3,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 12,
+      "deadline_label": "残り12日",
+      "is_closed": false,
+      "posted_at": "2026-12-03 09:50",
       "match_score": 96,
       "tags": [
         "時給制",
@@ -4248,6 +4308,35 @@
       ]
     },
     {
+      "id": "cw_13638245",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "東京近郊在住歓迎｜時給2,000円〜のカメラアシスタント募集（未経験OK・業務委託）",
+      "url": "https://crowdworks.jp/public/jobs/13638245",
+      "description": "YouTube動画制作チームの カメラアシスタント業務 をお任せできるパートナーを募集します。 撮影現場での機材準備やサポート、素材整理などを中心にご対応いただきます。 ※本案件は 業務委託契約 であり、雇用契約ではありません...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_creation"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 2000,
+      "reward_label": "時給 2,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 12,
+      "deadline_label": "残り12日",
+      "is_closed": false,
+      "posted_at": "2026-12-03 09:50",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13622448",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5229,6 +5318,33 @@
       ]
     },
     {
+      "id": "cw_13639682",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【北海道のカメラマン必見】WEB広告用の動画撮影について",
+      "url": "https://crowdworks.jp/public/jobs/13639682",
+      "description": "今回、WEBサイト広告用の動画撮影をお願いします。 撮影日・撮影場所は、当日現地に迎える方のみご応募ください。 【撮影日/撮影場所】 日時：2026年12月8日 場所：北海道札幌市清田区 【 依頼内容 】 ・クリニ...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 33000,
+      "reward_max": 33000,
+      "reward_label": "33,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-03 12:16",
+      "match_score": 88,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13629806",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5822,119 +5938,6 @@
       "deadline_label": "残り4日",
       "is_closed": false,
       "posted_at": "2026-10-29 09:59",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13569054",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【１本３万円〜】旅系youtube編集募集！",
-      "url": "https://crowdworks.jp/public/jobs/13569054",
-      "description": "ご覧いただきありがとうございます Youtube動画の編集をしてくれる方を募集します。 ▪️業務内容 編集（Premiereベース・カット〜テロップまで） カット テロップ・SE アバン、スーパー の制作まで...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 300000,
-      "reward_label": "30,000円 〜 300,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-10-30 10:08",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "プロ編集ソフト"
-      ]
-    },
-    {
-      "id": "cw_13572753",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "💄【20代～30代前半・未経験OK！】「爆盛れできるコスメ紹介」をテーマにしたショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13572753",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、メイクをもっと楽しめるおすすめコスメや、思わず試してみたくなるアイテムを紹介するショート動画を編集してくださる方を募集します😊 普段のメイクに取り...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-10-31 09:18",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13572749",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🏠【20代～30代前半・未経験OK！】「生活が豊かになる便利グッズ」をテーマにしたショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13572749",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、日々の暮らしをより快適にしてくれる便利グッズを紹介するショート動画を編集してくださる方を募集します😊 普段何気なく過ごしている毎日の中で、「これが...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-10-31 09:16",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13576717",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【実績公開可】ビジネス系YouTubeチャンネルの編集者募集",
-      "url": "https://crowdworks.jp/public/jobs/13576717",
-      "description": "【 依頼内容 】 ビジネス系YouTubeチャンネルの動画編集業務をお願いいたします。 【 作業ボリューム 】 月2~4本程度 など 【 初稿納期 】 素材共有から約5日 【 契約金額(税込) 】 20,00...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-11-02 19:07",
       "match_score": 88,
       "tags": [
         "単価2万+",
