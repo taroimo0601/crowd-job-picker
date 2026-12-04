@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-04 19:56",
+  "updated_at": "2026-12-05 06:23",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 88,
+    "closed_count": 91,
     "ng_keyword_count": 2,
-    "total_excluded": 90
+    "total_excluded": 93
   },
   "password_required": false,
   "password_hash": "",
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 12,
-      "deadline_label": "残り12日",
+      "days_left": 11,
+      "deadline_label": "残り11日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -4057,8 +4057,8 @@
       "reward_label": "30,000円 〜 50,000円",
       "is_unspecified": false,
       "proposals": 1,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-04 09:05",
       "match_score": 94,
@@ -4383,8 +4383,8 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 12,
-      "deadline_label": "残り12日",
+      "days_left": 11,
+      "deadline_label": "残り11日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 90,
@@ -5348,6 +5348,34 @@
       ]
     },
     {
+      "id": "cw_13643274",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【NARUTO好き大歓迎！】YouTube動画の編集者さんを大募集！AI編集歓迎／早期単価アップあり／ご自身のペースでOK！",
+      "url": "https://crowdworks.jp/public/jobs/13643274",
+      "description": "募集要項をご覧いただきありがとうございます！ 現在は主に、漫画「NARUTO」の考察・解説動画を編集していただける方を大募集中です！ 【当案件の魅力】 ①NARUTO界隈を盛り上げるお仕事 みなさまが作ってくださる動画...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "ar_vr"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 7,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-04 22:39",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "lc_vid_05",
       "platform": "lancers",
       "platform_name": "ランサーズ",
@@ -5391,9 +5419,9 @@
       "reward_max": 33000,
       "reward_label": "33,000円",
       "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 13,
-      "deadline_label": "残り13日",
+      "proposals": 2,
+      "days_left": 12,
+      "deadline_label": "残り12日",
       "is_closed": false,
       "posted_at": "2026-12-03 12:16",
       "match_score": 88,
@@ -5912,34 +5940,6 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-10-27 15:50",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13566301",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【1セット30,000円】YouTube長尺動画の編集者募集｜台本・指示書あり",
-      "url": "https://crowdworks.jp/public/jobs/13566301",
-      "description": "ご覧いただきありがとうございます。 YouTubeに投稿する長尺動画を編集していただける方を募集しています。 約20分のインタビュー素材1本から、トンマナ（雰囲気・演出）の違う動画を約3パターン分作成いただきたいです。 （例...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_script"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 30000,
-      "reward_label": "30,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-10-28 18:21",
       "match_score": 88,
       "tags": [
         "単価2万+",
