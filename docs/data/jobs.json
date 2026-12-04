@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04 00:40",
+  "updated_at": "2026-12-04 19:56",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 89,
-    "ng_keyword_count": 1,
+    "closed_count": 88,
+    "ng_keyword_count": 2,
     "total_excluded": 90
   },
   "password_required": false,
@@ -452,6 +452,34 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-11-11 10:07",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13642162",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月収50万円可能／青天井で昇給◎】オンラインスクール運営事務＆動画編集スタッフ募集【フルリモート】",
+      "url": "https://crowdworks.jp/public/jobs/13642162",
+      "description": "事業拡大に伴い、オンラインスクールの運営を支える 「事務×動画編集」の長期パートナーを募集します。 「継続案件で安定して稼ぎたい」 「動画編集の単発案件だけでは収入が伸びない」 「年商2億円規模の企業でビジネスを学びながら...",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 3,
+      "deadline_label": "残り3日",
+      "is_closed": false,
+      "posted_at": "2026-12-04 15:09",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -4011,6 +4039,36 @@
       ]
     },
     {
+      "id": "cw_13640325",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【Instagramリール出演モデル募集】 20代女性を中心に募集｜顔出し・台本あり／継続依頼あり",
+      "url": "https://crowdworks.jp/public/jobs/13640325",
+      "description": "はじめまして！ AI活用や動画編集、SNS運用などを学べるオンラインスクールの集客用Instagramアカウントを運営しています。 今回、Instagramリールに顔出しで出演していただけるモデル・演者の方を募集します！ 20代...",
+      "category": "video_script",
+      "subcategories": [
+        "video_script",
+        "tiktok_short",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 9,
+      "deadline_label": "残り9日",
+      "is_closed": false,
+      "posted_at": "2026-12-04 09:05",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5882,62 +5940,6 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-10-28 18:21",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13566446",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🧠【20代～30代前半・未経験OK！】「意外と知られていない雑学」のショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13566446",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、思わず誰かに話したくなるような意外と知られていない雑学を紹介するショート動画を編集してくださる方を募集します😊 身近な物や日常生活に隠された意外な...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-10-28 17:35",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13567773",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "☕【20代～30代前半・未経験OK！】「行きつけのカフェ紹介」のショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13567773",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、お気に入りのカフェや何度も通いたくなるおすすめのお店を紹介するショート動画を編集してくださる方を募集します😊 おしゃれな空間や美味しいメニュー、居...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-10-29 09:59",
       "match_score": 88,
       "tags": [
         "単価2万+",
