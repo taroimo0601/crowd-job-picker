@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 12:00",
+  "updated_at": "2026-12-06 21:56",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 91,
@@ -3181,6 +3181,35 @@
       ]
     },
     {
+      "id": "cw_13645183",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【選考厳格・実績必須】YouTube動画編集者募集｜継続で完成尺1分4,000〜5,000円／継続依頼",
+      "url": "https://crowdworks.jp/public/jobs/13645183",
+      "description": "音楽系YouTubeチャンネルの動画編集者を募集します！ 音楽・カルチャー・ネタを扱う、ネットミームや図解を多用したエンタメ系解説動画です。 ■ 応募前に必ずご確認くださいm(_ _)m これまで多数のご応募をいただきました...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 7,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-06 16:56",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13552909",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4650,6 +4679,34 @@
       ]
     },
     {
+      "id": "cw_13645227",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "🔥【3Dアニメーション動画編集者募集！】登録者18万人超・月間1億再生超えのYouTubeチャンネル！",
+      "url": "https://crowdworks.jp/public/jobs/13645227",
+      "description": "ご覧いただきありがとうございます！😊 現在、YouTubeチャンネルに投稿する3Dアニメーション動画の制作を担当していただける方を募集しています！ 当チャンネルは、 🎉チャンネル登録者数18万人超え！ 🚀月間再生数1億回超...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 180000,
+      "reward_max": 180000,
+      "reward_label": "180,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-06 17:50",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "cw_13568766",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5887,64 +5944,6 @@
       "tags": [
         "単価2万+",
         "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13562511",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "\"登録者50万人チャンネルのショート動画編集スタッフ募集！",
-      "url": "https://crowdworks.jp/public/jobs/13562511",
-      "description": "募集概要ビジネス関連のYouTubeチャンネル（登録者50万人超）でのショート動画編集に関する求人のご案内です。 初心者から上級者まで、マニュアルに従って業務を進められる方を募集しております。どうぞ奮ってご応募ください。 ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-10-27 15:50",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cc_vid_02",
-      "platform": "coconala",
-      "platform_name": "ココナラ（公開依頼）",
-      "title": "【急募】Instagram・TikTok用の縦型ショート動画（60秒×10本パッケージ）の編集代行",
-      "url": "https://coconala.com/requests/categories/22",
-      "description": "店舗集客用のショート動画10本分のカット・テンポ調整・ポップなテロップ挿入・BGM設定をお願いします。素材動画と構成台本はすべて共有済みのため、すぐに着手いただけます。",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "ad_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 25000,
-      "reward_max": 35000,
-      "reward_label": "25,000円 〜 35,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "posted_at": "2026-12-05 12:23",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "急募"
       ]
     }
   ]
