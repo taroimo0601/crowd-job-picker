@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07 06:10",
+  "updated_at": "2026-12-07 12:03",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 1,
-    "ng_keyword_count": 0,
-    "total_excluded": 1
+    "closed_count": 87,
+    "ng_keyword_count": 4,
+    "total_excluded": 91
   },
   "password_required": false,
   "password_hash": "",
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -1467,6 +1467,60 @@
       ]
     },
     {
+      "id": "cw_13646140",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【未経験可/月25万〜】トップクラスのWebマーケを実践で習得！手厚いOJTありのYouTubeディレクター",
+      "url": "https://crowdworks.jp/public/jobs/13646140",
+      "description": "ご覧いただきありがとうございます！ 弊社は世界3拠点にて、YouTube事業、システム開発等を手掛けるWebマーケティング企業です。 集客からセールスまで完全に自社内製化しており、業界トップクラスの利益率と盤石な経営基盤を確立して...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 250000,
+      "reward_max": 300000,
+      "reward_label": "250,000円 〜 300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:34",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13646138",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【フルコミット限定】月給25万円＋インセンティブ／世界3拠点WEB会社でSNSショート動画の運用ディレクター募集",
+      "url": "https://crowdworks.jp/public/jobs/13646138",
+      "description": "◆◇ はじめに：本募集のポイント ◇◆ 1. 【安定＋還元】月額25万円（最低保証）＋ アカウント成果に応じた「歩合給（インセンティブ）」支給！ 2. 【自社案件】集客〜セールスまで完全自社内製化。強固な経営基盤のもと、裁量を持っ...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 250000,
+      "reward_max": 300000,
+      "reward_label": "250,000円 〜 300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:34",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13570175",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1715,6 +1769,90 @@
       ]
     },
     {
+      "id": "cw_13646454",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【YouTube運用ディレクター／マーケターの経験がある方】を募集します。",
+      "url": "https://crowdworks.jp/public/jobs/13646454",
+      "description": "依頼内容は以下の通りです。 【 依頼内容 】 - YouTubeチャンネルの企画・構成立案 - 動画編集チームとの連携およびディレクション - アナリティクスを用いた数値分析・改善提案 - SEO／サムネイル／タイトル最...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:45",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13646442",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【縦型動画・TikTok動画・リール動画・企画・編集】ができる動画クリエイターさんを募集させていただきます。",
+      "url": "https://crowdworks.jp/public/jobs/13646442",
+      "description": "依頼内容は以下の通りです。 【 依頼内容 】 ・動画の企画、撮影、構成、編集、 ・ショート用の動画作成 ・TikTok用のショート動画作成 ・サムネイル作成 ★ディレクターとして企画から配信まで出来る方を優先します...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "video_creation"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:45",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13646440",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【縦型動画・TikTok動画・リール動画・企画・編集】ができる動画クリエイターさんを募集させていただきます。",
+      "url": "https://crowdworks.jp/public/jobs/13646440",
+      "description": "依頼内容は以下の通りです。 【 依頼内容 】 ・動画の企画、撮影、構成、編集、 ・ショート用の動画作成 ・TikTok用のショート動画作成 ・サムネイル作成 ★ディレクターとして企画から配信まで出来る方を優先します...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "video_creation"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:45",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "mw_37093",
       "platform": "mamaworks",
       "platform_name": "ママワークス",
@@ -1762,6 +1900,34 @@
       "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-10-22 12:49",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13644107",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【募集要項】「少数精鋭」企業の「採用・集客」に直結させる専属SNSディレクター募集（企業公式運用・成果実績必須）",
+      "url": "https://crowdworks.jp/public/jobs/13644107",
+      "description": "【概要】 弊社が展開するSNS運用代行事業（TikTok / Instagram / YouTube Shorts等）の事業拡大・大型案件獲得に伴い、クライアントの課題（特に「採用課題の解決」や「新規集客」）をSNSを通して実現でき...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 12,
+      "deadline_label": "残り12日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 10:57",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -4098,6 +4264,36 @@
       ]
     },
     {
+      "id": "cw_13644789",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【ずんだもん×競馬】YMM4動画編集｜台本・素材完備｜継続歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13644789",
+      "description": "数あるご応募の中からご覧いただき、ありがとうございます！ 競走馬の生い立ちや、感動のレースを取り上げるYouTubeチャンネルの動画編集をお任せできる方を探しています。 台本・素材・マニュアルはそろっているので、編集と演出をお...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 11:14",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4412,8 +4608,8 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 90,
@@ -4700,34 +4896,6 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-12-06 17:50",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13568766",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【募集要項】「少数精鋭」企業の「採用・集客」に直結させる専属SNSディレクター募集（企業公式運用・成果実績必須）",
-      "url": "https://crowdworks.jp/public/jobs/13568766",
-      "description": "【概要】 弊社が展開するSNS運用代行事業（TikTok / Instagram / YouTube Shorts等）の事業拡大・大型案件獲得に伴い、クライアントの課題（特に「採用課題の解決」や「新規集客」）をSNSを通して実現でき...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 150000,
-      "reward_max": 200000,
-      "reward_label": "150,000円 〜 200,000円",
-      "is_unspecified": false,
-      "proposals": 8,
-      "days_left": 1,
-      "deadline_label": "残り1日",
-      "is_closed": false,
-      "posted_at": "2026-11-17 09:02",
       "match_score": 88,
       "tags": [
         "高単価5万+",
@@ -5449,8 +5617,8 @@
       "reward_label": "33,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 11,
-      "deadline_label": "残り11日",
+      "days_left": 10,
+      "deadline_label": "残り10日",
       "is_closed": false,
       "posted_at": "2026-12-03 12:16",
       "match_score": 88,
@@ -5774,172 +5942,6 @@
       "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-10-26 13:23",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13559626",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🌄【20代～30代前半・未経験OK！】「国内の絶景スポット紹介」をテーマにしたショート動画の編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13559626",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、日本国内の絶景スポットを紹介するショート動画を編集してくださる方を募集します😊 「思わず旅行に行きたくなる景色を知りたい！」「次の休日に訪れたい場...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 5,
-      "deadline_label": "残り5日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 12:36",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13559620",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🍱【20代～30代前半・未経験OK！】「作り置きにピッタリの料理」をテーマにしたショート動画の編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13559620",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、作り置きにピッタリの料理を紹介するショート動画を編集してくださる方を募集します😊 「忙しい日の料理を少しでも楽にしたい！」「毎日の自炊を効率よく楽...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 5,
-      "deadline_label": "残り5日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 12:33",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13558977",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【動画編集・在宅ワーク】TikTok＆Instagramリール動画の切り抜き編集スタッフ募集！",
-      "url": "https://crowdworks.jp/public/jobs/13558977",
-      "description": "🌸 数ある求人の中からご覧いただきありがとうございます 🌸 私たちは、YouTubeやライブ配信などの人気コンテンツから魅力的なシーンを抽出し、TikTokやInstagramリール、YouTubeショート向けに「切り抜き動画」...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 17:17",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13557803",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【センスが磨かれる】「お気に入りの空間と休日Vlog」リール動画クリエイター募集！",
-      "url": "https://crowdworks.jp/public/jobs/13557803",
-      "description": "「平日は仕事ばかりの毎日……もっと自分の感性を活かせる、ワクワクすることに挑戦したい！」 「Instagramで見るおしゃれなカフェや旅のVlogの世界観が好きで、自分でも作ってみたい」 今の働き方に少し物足りなさを感じながらも、...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 16:41",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13556810",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【実績作りたい方大歓迎】看護師転職エージェントのTikTok・YouTubeショートSNSマーケターを募集！！",
-      "url": "https://crowdworks.jp/public/jobs/13556810",
-      "description": "はじめまして、看護師特化の転職エージェント「ニジ看護転職」と申します。 この度、弊社が運営するTikTok・YouTubeショート・Instagramリール向けに、ショート動画の企画・制作をお任せできる、看護師経験のある方を募集しま...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 12,
-      "deadline_label": "残り12日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 15:50",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13562083",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "✨美容系Instagramの投稿＆リール作成スタッフ募集！ご自宅やカフェで♩",
-      "url": "https://crowdworks.jp/public/jobs/13562083",
-      "description": "🌸 数ある求人の中からご覧いただきありがとうございます 🌸 私たちは、20代のメンバーを中心に、InstagramやYouTubeショートで「最新の美容・トレンドコスメ情報」を楽しく発信する動画・画像メディアを運営しています♩ ...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 5,
-      "deadline_label": "残り5日",
-      "is_closed": false,
-      "posted_at": "2026-10-27 09:01",
       "match_score": 88,
       "tags": [
         "単価2万+",
