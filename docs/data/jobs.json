@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-07 12:03",
+  "updated_at": "2026-12-07 23:47",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 87,
-    "ng_keyword_count": 4,
-    "total_excluded": 91
+    "closed_count": 85,
+    "ng_keyword_count": 0,
+    "total_excluded": 85
   },
   "password_required": false,
   "password_hash": "",
@@ -1509,7 +1509,7 @@
       "reward_max": 300000,
       "reward_label": "250,000円 〜 300,000円",
       "is_unspecified": false,
-      "proposals": 0,
+      "proposals": 2,
       "days_left": 14,
       "deadline_label": "残り14日",
       "is_closed": false,
@@ -1813,7 +1813,7 @@
       "reward_max": 250000,
       "reward_label": "200,000円 〜 250,000円",
       "is_unspecified": false,
-      "proposals": 0,
+      "proposals": 1,
       "days_left": 14,
       "deadline_label": "残り14日",
       "is_closed": false,
@@ -1841,7 +1841,7 @@
       "reward_max": 250000,
       "reward_label": "200,000円 〜 250,000円",
       "is_unspecified": false,
-      "proposals": 0,
+      "proposals": 1,
       "days_left": 14,
       "deadline_label": "残り14日",
       "is_closed": false,
@@ -1923,11 +1923,67 @@
       "reward_max": 200000,
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
-      "proposals": 1,
+      "proposals": 2,
       "days_left": 12,
       "deadline_label": "残り12日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13647074",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【登録者26万＆16万の現役YouTuber運営】SNS運用代行、コンサルYouTube動画（20分×10本）一括パートナー募集",
+      "url": "https://crowdworks.jp/public/jobs/13647074",
+      "description": "【依頼概要】 弊社の法人向けSNS運用代行サービスをPRするためのYouTube動画（1本あたり約20分・全10本）の企画・構成・ディレクション・動画編集を一括でお任せできる制作パートナー様（ディレクター様・制作チーム様）を募集いた...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 137500,
+      "reward_max": 137500,
+      "reward_label": "137,500円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 15:57",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13647070",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【登録者26万＆16万の現役YouTuber運営】SNS運用代行、コンサルYouTube動画（20分×10本）一括パートナー募集",
+      "url": "https://crowdworks.jp/public/jobs/13647070",
+      "description": "【依頼概要】 弊社の法人向けSNS運用代行サービスをPRするためのYouTube動画（1本あたり約20分・全10本）の企画・構成・ディレクション・動画編集を一括でお任せできる制作パートナー様（ディレクター様・制作チーム様）を募集...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 137500,
+      "reward_max": 137500,
+      "reward_label": "137,500円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 15:57",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -4706,6 +4762,34 @@
       ]
     },
     {
+      "id": "cw_13647190",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【演出動画制作者募集】案件数増加による動画編集者の募集のお知らせ",
+      "url": "https://crowdworks.jp/public/jobs/13647190",
+      "description": "本案件をご覧いただき誠にありがとうございます。 現在、弊社映像制作部では案件数の増加に伴い、【オンラインオリパの演出動画】を制作いただける映像クリエイターを募集しております。 今回募集する映像は、パチンコ・パチスロの当たり...",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing",
+        "video_creation"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 300000,
+      "reward_max": 400000,
+      "reward_label": "300,000円 〜 400,000円",
+      "is_unspecified": false,
+      "proposals": 7,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 15:54",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "cw_11562039",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5864,88 +5948,6 @@
         "単価2万+",
         "穴場(応募3件以下)",
         "プロ編集ソフト"
-      ]
-    },
-    {
-      "id": "cw_13555160",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🏋️‍♀️【20代～30代前半・未経験OK！】女性向けダンベルを使った筋トレのショート動画編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13555160",
-      "description": "ご覧いただきありがとうございます！ 今回は、女性向けのダンベルを使った筋トレを紹介するショート動画を編集してくださる方を募集します😊 「自宅で気軽に運動を始めたい」「無理なく体を引き締めたい」という女性に向けて、初心者でも...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-10-23 13:55",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13555131",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🍂【20代～30代前半・未経験OK！】「秋の味覚を使った絶品料理」をテーマにしたショート動画の編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13555131",
-      "description": "ご覧いただきありがとうございます！ 20代～30代前半の方を対象に、料理系ショート動画の編集にご協力いただける方を募集しています😊 今回お願いしたいのは、30～60秒程度の料理紹介動画の編集です！Instagramのリール...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-10-23 13:40",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13559731",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🐟【20代～30代前半・未経験OK！】「実は美味しい魚」をテーマにしたショート動画の編集者さんを募集します✨",
-      "url": "https://crowdworks.jp/public/jobs/13559731",
-      "description": "ご覧いただきありがとうございます！ 今回は、20代～30代前半の方を対象に、意外と知られていない美味しい魚を紹介するショート動画を編集してくださる方を募集します😊 「いつも同じ魚ばかり選んでしまう」「まだ食べたことのない美...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 5,
-      "deadline_label": "残り5日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 13:23",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
       ]
     }
   ]
