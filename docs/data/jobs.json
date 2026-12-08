@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-08 16:26",
+  "updated_at": "2026-12-09 06:48",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 85,
-    "ng_keyword_count": 0,
-    "total_excluded": 85
+    "closed_count": 86,
+    "ng_keyword_count": 1,
+    "total_excluded": 87
   },
   "password_required": false,
   "password_hash": "",
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 8,
-      "deadline_label": "残り8日",
+      "days_left": 7,
+      "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -1880,6 +1880,37 @@
       ]
     },
     {
+      "id": "cw_13650343",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "🔥【2Dアニメーションショート動画編集者募集！】キャラクターを踊らせる！音ハメ・ダンス動画制作！",
+      "url": "https://crowdworks.jp/public/jobs/13650343",
+      "description": "ご覧いただきありがとうございます！😊 現在、YouTubeチャンネルに投稿するキャラクターのダンス・アニメーション動画の制作を担当していただける方を募集しています！ 当チャンネルは、 🎉チャンネル登録者数18万人超え！ 🚀...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "character_animation",
+        "tiktok_short",
+        "video_creation",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 180000,
+      "reward_max": 180000,
+      "reward_label": "180,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-08 23:38",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13552291",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1924,8 +1955,8 @@
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 11,
-      "deadline_label": "残り11日",
+      "days_left": 10,
+      "deadline_label": "残り10日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
       "match_score": 94,
@@ -4694,10 +4725,37 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 8,
-      "deadline_label": "残り8日",
+      "days_left": 7,
+      "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "mw_39871",
+      "platform": "mamaworks",
+      "platform_name": "ママワークス",
+      "title": "Webマーケティングディレクター / 業務委託 【完全在宅】戦略立案からチーム構築まで！Webマーケ経験を活かすお仕事♪ 株式会社ヴィヴィッドクローバー 「これまでのマー",
+      "url": "https://mamaworks.jp/job/39871",
+      "description": "Webマーケティングディレクター / 業務委託 【完全在宅】戦略立案からチーム構築まで！Webマーケ経験を活かすお仕事♪ 株式会社ヴィヴィッドクローバー 「これまでのマーケティング経験を、もっと主体的に活かしたい」 「ゼロから組織を作り上げる仕事に挑戦したい」 そんな方におすすめのお仕事です♪ ⊹ ࣪ ˖ ───────── ⊹ ࣪ ˖ 株式会社ヴィヴィッドクローバーは、アニメ・スポーツ・音楽といったエンターテインメント業界の法人向けに",
+      "category": "ar_vr",
+      "subcategories": [
+        "ar_vr"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 2000,
+      "reward_label": "時給 2,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "募集中",
+      "posted_at": "2026-12-09 06:48",
       "match_score": 90,
       "tags": [
         "時給制",
@@ -5659,6 +5717,34 @@
       ]
     },
     {
+      "id": "cw_13650498",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【完全在宅・時給1,540円〜】カー用品・キャンプ用品の広告動画・画像制作｜どちらかの経験でOK◎改善提案も歓迎✨",
+      "url": "https://crowdworks.jp/public/jobs/13650498",
+      "description": "＼ ＼ カー用品・キャンプ用品ブランドの広告クリエイティブを、あなたの手で ／／ Facebook・Instagram・Amazon広告で使う 商品の魅力を伝える広告動画（カット割り・テロップ入れなど）や 広告...",
+      "category": "ad_video",
+      "subcategories": [
+        "ad_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 02:06",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "lc_vid_05",
       "platform": "lancers",
       "platform_name": "ランサーズ",
@@ -5703,8 +5789,8 @@
       "reward_label": "33,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-03 12:16",
       "match_score": 88,
@@ -5862,94 +5948,6 @@
         "単価2万+",
         "低倍率",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13555135",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【女性優遇】動画制作の依頼【継続案件】【月数万可能】",
-      "url": "https://crowdworks.jp/public/jobs/13555135",
-      "description": "数あるお仕事の中から ご覧いただきありがとうございます。 【 依頼内容 】 YouTube動画の編集をお願いしたいと思っております。 案件によって作業内容が異なるため 都度、詳細をお話ししていきま...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_creation"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 7,
-      "deadline_label": "残り7日",
-      "is_closed": false,
-      "posted_at": "2026-10-23 15:23",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13552758",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【長期、大量募集ございます】ワンピース、ナルト、toloveるなどジャンプ系の反応集ショート動画編集者さんを募集いたします",
-      "url": "https://crowdworks.jp/public/jobs/13552758",
-      "description": "当方が運営するYouTubeチャンネルにて使用する 縦型ショート動画を編集いただける方を募集致します。 参考動画のような動画を作る事ができる方を探しております。 当方は100万再生〜500万再生以上回っている人気動画を投稿し...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-10-22 14:20",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cc_vid_01",
-      "platform": "coconala",
-      "platform_name": "ココナラ（公開依頼）",
-      "title": "【MV・歌ってみた動画】VTuberオリジナル楽曲のリリックモーション＆ミュージックビデオ制作のご依頼",
-      "url": "https://coconala.com/requests/categories/22",
-      "description": "立ち絵イラスト（PSD差分あり）と背景素材、音源データは完成済みです。After Effectsを用いたリリックモーション・カメラワーク演出でかっこいいMVを制作していただける方を探しています。",
-      "category": "mv_singing",
-      "subcategories": [
-        "mv_singing",
-        "motion_graphics",
-        "char_animation_prod"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 5,
-      "deadline_label": "残り5日",
-      "posted_at": "2026-10-22 17:02",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "プロ編集ソフト"
       ]
     }
   ]
