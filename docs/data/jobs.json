@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 23:47",
+  "updated_at": "2026-12-08 16:26",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 85,
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -1924,8 +1924,8 @@
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 12,
-      "deadline_label": "残り12日",
+      "days_left": 11,
+      "deadline_label": "残り11日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
       "match_score": 94,
@@ -4350,6 +4350,36 @@
       ]
     },
     {
+      "id": "cw_13647687",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【長期依頼、大量募集あります】ガンダム系アニメの反応集ショート動画編集者さんを募集します",
+      "url": "https://crowdworks.jp/public/jobs/13647687",
+      "description": "当方が運営するYouTubeチャンネルにて使用する 縦型ショート動画を編集いただける方を募集致します。 参考動画のような動画を作る事ができる方を探しております。 当方は100万再生〜500万再生以上回っている人気動画を投稿し...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 1,
+      "deadline_label": "残り1日",
+      "is_closed": false,
+      "posted_at": "2026-12-08 15:48",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4664,8 +4694,8 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 90,
@@ -4759,34 +4789,6 @@
       "tags": [
         "高単価5万+",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13647190",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【演出動画制作者募集】案件数増加による動画編集者の募集のお知らせ",
-      "url": "https://crowdworks.jp/public/jobs/13647190",
-      "description": "本案件をご覧いただき誠にありがとうございます。 現在、弊社映像制作部では案件数の増加に伴い、【オンラインオリパの演出動画】を制作いただける映像クリエイターを募集しております。 今回募集する映像は、パチンコ・パチスロの当たり...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing",
-        "video_creation"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 300000,
-      "reward_max": 400000,
-      "reward_label": "300,000円 〜 400,000円",
-      "is_unspecified": false,
-      "proposals": 7,
-      "days_left": 7,
-      "deadline_label": "残り7日",
-      "is_closed": false,
-      "posted_at": "2026-12-07 15:54",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
       ]
     },
     {
@@ -5701,8 +5703,8 @@
       "reward_label": "33,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-03 12:16",
       "match_score": 88,
