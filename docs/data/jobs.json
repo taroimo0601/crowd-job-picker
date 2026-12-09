@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 15:29",
+  "updated_at": "2026-12-10 07:09",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 86,
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 7,
-      "deadline_label": "残り7日",
+      "days_left": 6,
+      "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -1264,6 +1264,33 @@
       "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-09 12:04",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13651686",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【獣医師免許をお持ちの方】ペット整体・講師未経験OK！オンライン講師・動画出演／月30万円～",
+      "url": "https://crowdworks.jp/public/jobs/13651686",
+      "description": "＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 🐾 獣医師としての専門知識を活かして、 オンライン講師に挑戦してみませんか？ 獣医師免許をお持ちで、 ペット整体や動物の健康維持に興味・関心のある方を...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 300000,
+      "reward_max": 300000,
+      "reward_label": "300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 15:36",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2034,8 +2061,8 @@
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
       "match_score": 94,
@@ -4833,8 +4860,8 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 7,
-      "deadline_label": "残り7日",
+      "days_left": 6,
+      "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 90,
@@ -5903,33 +5930,6 @@
       "days_left": 6,
       "deadline_label": "残り6日",
       "posted_at": "2026-10-22 17:00",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13639682",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【北海道のカメラマン必見】WEB広告用の動画撮影について",
-      "url": "https://crowdworks.jp/public/jobs/13639682",
-      "description": "今回、WEBサイト広告用の動画撮影をお願いします。 撮影日・撮影場所は、当日現地に迎える方のみご応募ください。 【撮影日/撮影場所】 日時：2026年12月8日 場所：北海道札幌市清田区 【 依頼内容 】 ・クリニ...",
-      "category": "video_shooting",
-      "subcategories": [
-        "video_shooting"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 33000,
-      "reward_max": 33000,
-      "reward_label": "33,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 8,
-      "deadline_label": "残り8日",
-      "is_closed": false,
-      "posted_at": "2026-12-03 12:16",
       "match_score": 88,
       "tags": [
         "単価2万+",
