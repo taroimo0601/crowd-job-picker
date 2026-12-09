@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 06:48",
+  "updated_at": "2026-12-09 15:29",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 86,
@@ -1244,6 +1244,33 @@
       ]
     },
     {
+      "id": "cw_13651039",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【獣医師免許をお持ちの方】ペット整体・講師未経験OK！オンライン講師・動画出演／月30万円～",
+      "url": "https://crowdworks.jp/public/jobs/13651039",
+      "description": "＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 🐾 獣医師としての専門知識を活かして、 オンライン講師に挑戦してみませんか？ 獣医師免許をお持ちで、 ペット整体や動物の健康維持に興味・関心のある方を...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 300000,
+      "reward_max": 300000,
+      "reward_label": "300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 8,
+      "deadline_label": "残り8日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 12:04",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13563616",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1568,7 +1595,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-04 02:37",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -1853,6 +1880,58 @@
       ]
     },
     {
+      "id": "mw_39473",
+      "platform": "mamaworks",
+      "platform_name": "ママワークス",
+      "title": "Google／Yahoo!検索広告運用 / 業務委託 【在宅×検索広告】Google・Yahoo!広告の運用経験を活かせる！キーワード設計から改善まで担う実践型ポジション",
+      "url": "https://mamaworks.jp/job/39473",
+      "description": "Google／Yahoo!検索広告運用 / 業務委託 【在宅×検索広告】Google・Yahoo!広告の運用経験を活かせる！キーワード設計から改善まで担う実践型ポジション♪ 株式会社ZEALS AI Agency 「この除外キーワード、効いた。」 その手応えを、もっと大きなフィールドで感じてみませんか？ 株式会社ZEALS AI Agencyは、ZEALSグループのマーケティング支援会社として、動画広告を軸に企業の成長支援を行っています",
+      "category": "ad_video",
+      "subcategories": [
+        "ad_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "募集中",
+      "posted_at": "2026-12-09 15:30",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "mw_39474",
+      "platform": "mamaworks",
+      "platform_name": "ママワークス",
+      "title": "LINE広告運用 / 業務委託 【在宅×LINE広告】LINE広告の運用経験を活かせる！配信設計から改善まで担う実践型ポジション♪ 株式会社ZEALS AI Agency",
+      "url": "https://mamaworks.jp/job/39474",
+      "description": "LINE広告運用 / 業務委託 【在宅×LINE広告】LINE広告の運用経験を活かせる！配信設計から改善まで担う実践型ポジション♪ 株式会社ZEALS AI Agency LINE広告の数字を、もっと深く読み解いていきたい。 そんな方に届けたい求人です。 ZEALSグループのマーケティング支援会社として、動画広告を軸に企業の成長支援を行っています。 LINE をはじめ複数媒体を横断しながら、クリエイティブと運用の両面から成果最大化を目指",
+      "category": "ad_video",
+      "subcategories": [
+        "ad_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "募集中",
+      "posted_at": "2026-12-09 15:30",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "mw_37093",
       "platform": "mamaworks",
       "platform_name": "ママワークス",
@@ -1872,7 +1951,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-11 10:44",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2041,7 +2120,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-11 10:44",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2069,7 +2148,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-11 10:44",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2096,7 +2175,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-11 10:44",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2155,7 +2234,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-11 10:44",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2211,7 +2290,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-10-28 19:24",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -2238,7 +2317,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-19 21:35",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -4440,6 +4519,35 @@
       ]
     },
     {
+      "id": "cw_13649025",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "動画編集の経験者限定｜シニア向けの説明・解説動画｜AIの使用OK",
+      "url": "https://crowdworks.jp/public/jobs/13649025",
+      "description": "動画編集の経験者限定｜シニア向けの説明・解説動画｜AIの使用OK こんにちは 菜の花1 です。 シニア向けのYouTubeの動画の編集をしていただける方を募集します。 編集が上手な方には継続の依頼もあります。 Y...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 22000,
+      "reward_max": 22000,
+      "reward_label": "22,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 2,
+      "deadline_label": "残り2日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 15:29",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13637529",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4668,7 +4776,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-18 03:58",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 90,
       "tags": [
         "時給制",
@@ -4699,7 +4807,7 @@
       "proposals": 0,
       "days_left": 7,
       "deadline_label": "募集中",
-      "posted_at": "2026-11-18 03:58",
+      "posted_at": "2026-12-09 15:30",
       "match_score": 90,
       "tags": [
         "時給制",
@@ -4785,6 +4893,34 @@
       "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-11-25 10:30",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13651373",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【継続あり・週１可】家庭菜園のYouTube(合計60万人登録)の動画を作成して頂ける方を大募集！",
+      "url": "https://crowdworks.jp/public/jobs/13651373",
+      "description": "家庭菜園YouTubeチャンネル(60万人登録)のShortやTikTokを作成して頂ける方を募集！ 家庭菜園のYouTubeチャンネル(合計60万登録)を運営しております。 Short動画を作成して頂ける編集者を複数名追加で...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 600000,
+      "reward_max": 600000,
+      "reward_label": "600,000円",
+      "is_unspecified": false,
+      "proposals": 10,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 13:18",
       "match_score": 88,
       "tags": [
         "高単価5万+",
@@ -4931,6 +5067,35 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-11-20 14:14",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13651110",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【高単価・継続あり】YouTube動画編集・動画作成",
+      "url": "https://crowdworks.jp/public/jobs/13651110",
+      "description": "【 依頼内容 】 ・対談形式動画のYouTube動画の編集業務をお願いします。 ・動画素材をお渡しするので、以下のような動画を作成していただきたいです。 https://www.youtube.com/watch?v...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_creation",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 250000,
+      "reward_max": 300000,
+      "reward_label": "250,000円 〜 300,000円",
+      "is_unspecified": false,
+      "proposals": 15,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-09 11:29",
       "match_score": 88,
       "tags": [
         "高単価5万+",
@@ -5717,34 +5882,6 @@
       ]
     },
     {
-      "id": "cw_13650498",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【完全在宅・時給1,540円〜】カー用品・キャンプ用品の広告動画・画像制作｜どちらかの経験でOK◎改善提案も歓迎✨",
-      "url": "https://crowdworks.jp/public/jobs/13650498",
-      "description": "＼ ＼ カー用品・キャンプ用品ブランドの広告クリエイティブを、あなたの手で ／／ Facebook・Instagram・Amazon広告で使う 商品の魅力を伝える広告動画（カット割り・テロップ入れなど）や 広告...",
-      "category": "ad_video",
-      "subcategories": [
-        "ad_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-12-09 02:06",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
       "id": "lc_vid_05",
       "platform": "lancers",
       "platform_name": "ランサーズ",
@@ -5797,157 +5934,6 @@
       "tags": [
         "単価2万+",
         "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13629806",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【継続案件】YouTube動画編集スタッフ募集｜完全マニュアル完備・経験者歓迎",
-      "url": "https://crowdworks.jp/public/jobs/13629806",
-      "description": "YouTube向けの動画の編集から投稿までをお願いいたします。 作業はすべてマニュアル化しておりますので、基本的にはマニュアルに沿って進めていただくだけです。 作業内容 ・動画素材のダウンロード ・Vrewで文字起こし・カ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "ar_vr",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 6,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-28 21:33",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13603569",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【継続あり】YouTube動画編集者募集｜Final Cut Pro／長尺＋ショート動画制作",
-      "url": "https://crowdworks.jp/public/jobs/13603569",
-      "description": "税金・海外移住をテーマとしたYouTubeチャンネルの動画編集を担当していただける方を募集しています。 「これまでの動画編集経験を活かしたい」 「継続的にYouTube動画の制作に携わりたい」 「視聴者への伝わりやすさや、飽...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing",
-        "tiktok_short",
-        "video_creation"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 3,
-      "deadline_label": "残り3日",
-      "is_closed": false,
-      "posted_at": "2026-11-15 00:53",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13601898",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【経験者大募集！】VTuberの切り抜きYouTubeの動画編集者募集！【長期採用/マニュアル完備/Vtuber好き大歓迎】",
-      "url": "https://crowdworks.jp/public/jobs/13601898",
-      "description": "数あるお仕事の中からご興味を持って頂き、誠にありがとうございます！ 【 概要 】 私が運営するVTuberさんの切り抜きチャンネルで、動画を一緒に制作してくださる編集者さんを募集しています！ 「視聴者に刺さるテンポ感」や「演...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "char_animation_prod",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-11-13 19:57",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13590446",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【緊急募集!/長期案件/VTuber好き大歓迎！】最大手VTuberのYouTube切り抜き動画の編集者さんを募集します！",
-      "url": "https://crowdworks.jp/public/jobs/13590446",
-      "description": "数あるお仕事の中からご興味を持って頂き、誠にありがとうございます！ 【 概要 】 私が運営するVTuberさんの切り抜きチャンネルで、動画を一緒に制作してくださる編集者さんを募集しています！ 「視聴者に刺さるテンポ感」や「演...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "char_animation_prod"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-08 23:42",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件",
-        "急募"
-      ]
-    },
-    {
-      "id": "cw_13581908",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【長期案件/マニュアル完備/Vtuber好き大歓迎！】大手VTuberの切り抜きYouTubeの動画編集者募集！",
-      "url": "https://crowdworks.jp/public/jobs/13581908",
-      "description": "数あるお仕事の中からご興味を持って頂き、誠にありがとうございます！ 【 概要 】 私が運営するVTuberさんの切り抜きチャンネルで、動画を一緒に制作してくださる編集者さんを募集しています！ 「視聴者に刺さるテンポ感」や「演...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "char_animation_prod",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-04 23:14",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "低倍率",
-        "継続案件"
       ]
     }
   ]
