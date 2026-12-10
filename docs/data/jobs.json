@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:09",
+  "updated_at": "2026-12-11 00:07",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 86,
@@ -1065,8 +1065,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 6,
-      "deadline_label": "残り6日",
+      "days_left": 5,
+      "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -2060,9 +2060,9 @@
       "reward_max": 200000,
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "proposals": 3,
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
       "match_score": 94,
@@ -3569,6 +3569,35 @@
       ]
     },
     {
+      "id": "cw_13653235",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【熊本在住の方優先採用】【動画撮影・企画・編集】をしてくださる動画クリエイターさん募集",
+      "url": "https://crowdworks.jp/public/jobs/13653235",
+      "description": "【動画撮影・企画・編集】をしてくださる動画クリエイターさんを募集させていただきます。 依頼内容は以下の通りです。 【 依頼内容 】 ・動画の企画、撮影、構成、編集、 ・YouTubeショート、リール動画、TikTokの動画...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "video_shooting",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-10 10:25",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13552909",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4860,8 +4889,8 @@
       "reward_label": "時給 2,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 6,
-      "deadline_label": "残り6日",
+      "days_left": 5,
+      "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 90,
@@ -5378,6 +5407,33 @@
       ]
     },
     {
+      "id": "cw_13654113",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月10万も可】 2chショートのYouTube編集【主婦さん大歓迎/継続可】",
+      "url": "https://crowdworks.jp/public/jobs/13654113",
+      "description": "本案件では YouTube2chショートの編集ができる方を募集しています！ マニュアル完備なので、すぐに作業スタート可能です。 月間1億再生近くまでいったチャンネルでの編集になります！ 経験者ではない方はご遠慮ください。 ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 100000,
+      "reward_max": 100000,
+      "reward_label": "100,000円",
+      "is_unspecified": false,
+      "proposals": 12,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-10 15:58",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13631226",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5878,62 +5934,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13630349",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【作品重視】YouTube動画編集者募集｜継続で完成尺1分~5,000円／継続依頼",
-      "url": "https://crowdworks.jp/public/jobs/13630349",
-      "description": "音楽系YouTubeチャンネル「BIRDLAND」の動画編集者を募集します。 音楽・カルチャー・ネタを扱う、ネットミームや図解、テンポの良い演出を取り入れたエンタメ系解説動画です。 今後の投稿頻度拡大に向けて、継続的に依頼できる編...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 23,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-29 10:07",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "lc_vid_05",
-      "platform": "lancers",
-      "platform_name": "ランサーズ",
-      "title": "【Vyond / キャラクターアニメーション】研修・eラーニング講座用のアニメーション解説動画制作（全5本）",
-      "url": "https://www.lancers.jp/work/search/multimedia/movie?open=1&keyword=Vyond+%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
-      "description": "社内コンプライアンス研修向けのわかりやすいキャラクターアニメーション動画制作です。ナレーション音声と台本はご支給いたします。",
-      "category": "character_animation",
-      "subcategories": [
-        "character_animation",
-        "char_animation_prod",
-        "corporate_pr"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 40000,
-      "reward_max": 75000,
-      "reward_label": "40,000円 〜 75,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "posted_at": "2026-10-22 17:00",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
       ]
     }
   ]
