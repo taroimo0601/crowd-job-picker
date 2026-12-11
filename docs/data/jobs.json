@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 00:07",
+  "updated_at": "2026-12-11 20:25",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 86,
@@ -2037,34 +2037,6 @@
       "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-10-22 12:49",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13644107",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【募集要項】「少数精鋭」企業の「採用・集客」に直結させる専属SNSディレクター募集（企業公式運用・成果実績必須）",
-      "url": "https://crowdworks.jp/public/jobs/13644107",
-      "description": "【概要】 弊社が展開するSNS運用代行事業（TikTok / Instagram / YouTube Shorts等）の事業拡大・大型案件獲得に伴い、クライアントの課題（特に「採用課題の解決」や「新規集客」）をSNSを通して実現でき...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 150000,
-      "reward_max": 200000,
-      "reward_label": "150,000円 〜 200,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 8,
-      "deadline_label": "残り8日",
-      "is_closed": false,
-      "posted_at": "2026-12-07 10:57",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -5261,6 +5233,34 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-12-06 17:50",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
+      "id": "cw_13644107",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【募集要項】「少数精鋭」企業の「採用・集客」に直結させる専属SNSディレクター募集（企業公式運用・成果実績必須）",
+      "url": "https://crowdworks.jp/public/jobs/13644107",
+      "description": "【概要】 弊社が展開するSNS運用代行事業（TikTok / Instagram / YouTube Shorts等）の事業拡大・大型案件獲得に伴い、クライアントの課題（特に「採用課題の解決」や「新規集客」）をSNSを通して実現でき...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 8,
+      "deadline_label": "残り8日",
+      "is_closed": false,
+      "posted_at": "2026-12-07 10:57",
       "match_score": 88,
       "tags": [
         "高単価5万+",
