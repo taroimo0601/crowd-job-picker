@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13 07:57",
+  "updated_at": "2026-12-13 23:12",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 87,
+    "closed_count": 88,
     "ng_keyword_count": 0,
-    "total_excluded": 87
+    "total_excluded": 88
   },
   "password_required": false,
   "password_hash": "",
@@ -5256,7 +5256,7 @@
       "reward_max": 200000,
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
-      "proposals": 6,
+      "proposals": 8,
       "days_left": 6,
       "deadline_label": "残り6日",
       "is_closed": false,
