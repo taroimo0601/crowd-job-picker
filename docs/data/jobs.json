@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-13 23:12",
+  "updated_at": "2026-12-14 18:52",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 88,
-    "ng_keyword_count": 0,
-    "total_excluded": 88
+    "closed_count": 83,
+    "ng_keyword_count": 3,
+    "total_excluded": 86
   },
   "password_required": false,
   "password_hash": "",
@@ -1064,9 +1064,9 @@
       "reward_max": 3000,
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 3,
-      "deadline_label": "残り3日",
+      "proposals": 1,
+      "days_left": 2,
+      "deadline_label": "残り2日",
       "is_closed": false,
       "posted_at": "2026-12-03 09:50",
       "match_score": 96,
@@ -2678,6 +2678,33 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-19 10:02",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13661304",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【フルリモート／月額10万円〜】海外経験者歓迎！YouTube・SNSの企画・出演・編集＆CS担当募集",
+      "url": "https://crowdworks.jp/public/jobs/13661304",
+      "description": "初めまして。株式会社Jスタイルズの採用担当です。 私たちは「ワーホリキャリア.com」というサービス名で、ワーホリ・留学・海外経験者に特化したキャリアサポート並びに採用支援事業を行っています。 現在、国内外の独自求人は2000...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 100000,
+      "reward_max": 150000,
+      "reward_label": "100,000円 〜 150,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-14 13:59",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -4547,6 +4574,35 @@
       ]
     },
     {
+      "id": "cw_13660090",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【北海道・釧路地方在住歓迎】サロンの動画撮影カメラマン募集！継続依頼あり／1案件25,000円",
+      "url": "https://crowdworks.jp/public/jobs/13660090",
+      "description": "【概要】 弊社では、全国の企業・店舗向けに映像撮影サービスを展開しています。 今回、北海道釧路地方での撮影案件に対応いただける、業務委託のカメラマンを募集いたします。 企業紹介ムービーや店舗PR映像などの撮影をお任せ...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting",
+        "corporate_pr"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 27500,
+      "reward_max": 27500,
+      "reward_label": "27,500円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-14 13:43",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13649025",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4892,6 +4948,35 @@
       "days_left": 7,
       "deadline_label": "募集中",
       "posted_at": "2026-12-09 06:48",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13659052",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【スマホ撮影のみ】SNS・YouTubeの撮影スタッフ募集｜時給2,000円（日給16,000円目安）｜週1日〜",
+      "url": "https://crowdworks.jp/public/jobs/13659052",
+      "description": "YouTubeやSNSに投稿する動画の撮影を担当してくださる方を探しています。 撮影はすべてスマホで行います。一眼カメラなどの機材経験は必要ありません。 ■ この仕事のポイント ・スマホ撮影のみ（一眼・プロ機材の経験不要） ...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting",
+        "youtube_video"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 3000,
+      "reward_label": "時給 2,000円 〜 3,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-14 13:33",
       "match_score": 90,
       "tags": [
         "時給制",
@@ -5257,8 +5342,8 @@
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
       "proposals": 8,
-      "days_left": 6,
-      "deadline_label": "残り6日",
+      "days_left": 5,
+      "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-12-07 10:57",
       "match_score": 88,
@@ -5851,89 +5936,6 @@
       "tags": [
         "高単価5万+",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13613332",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【企業案件】AI×Premiere Proチャンネルのアシスタントディレクター募集",
-      "url": "https://crowdworks.jp/public/jobs/13613332",
-      "description": "※チャンネル立上げメンバー募集となります。AIや企画の考え方を学びながらできる場かと思います 【 概要 】 ・youtube動画編集に関与する動画素材の準備 ・企画の提案活動のサポート、リサーチ 【 依頼内容 】 ...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-19 23:23",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率",
-        "プロ編集ソフト"
-      ]
-    },
-    {
-      "id": "cw_13621716",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【完全在宅・週10時間〜】SNS運用パートナー募集（投稿制作・運用サポート・分析改善／業務委託）",
-      "url": "https://crowdworks.jp/public/jobs/13621716",
-      "description": "数ある案件の中からご覧いただき、誠にありがとうございます。 現在、YouTube・Instagram等のSNSアカウント運用体制の強化に伴い、継続的にご協力いただける業務委託パートナーの方を募集しております。 ■ 業務内容 ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 20,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-11-24 20:48",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13624602",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【募集】おもちゃの商品動画の撮影と撮り方のレクチャー（12/1撮影）",
-      "url": "https://crowdworks.jp/public/jobs/13624602",
-      "description": "この度は、本案件に興味を持っていただきありがとうございます。 Instagram・TikTokなどのショート動画を中心に、企業のSNS運用を支援しています。 ■どんな案件？ 玩具メーカーさまのInstagramで使う、商品紹...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-11-26 09:15",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
       ]
     }
   ]
