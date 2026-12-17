@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 02:49",
+  "updated_at": "2026-12-17 11:04",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 86,
-    "ng_keyword_count": 2,
-    "total_excluded": 88
+    "closed_count": 84,
+    "ng_keyword_count": 1,
+    "total_excluded": 85
   },
   "password_required": false,
   "password_hash": "",
@@ -3653,35 +3653,6 @@
       ]
     },
     {
-      "id": "cw_13667191",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【完全在宅・編集不要】YouTubeチャンネルの運営ディレクター募集【継続あり】",
-      "url": "https://crowdworks.jp/public/jobs/13667191",
-      "description": "ご覧いただきありがとうございます。 自社で運営しているYouTubeチャンネル（長尺）の運営ディレクターを募集します。 動画編集の実作業は別の編集者に依頼しているため、企画リサーチ・編集者への指示出し・初稿チェック・サムネイル...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 7,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-12-16 23:43",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "低倍率",
-        "継続案件"
-      ]
-    },
-    {
       "id": "cw_13552909",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5129,6 +5100,34 @@
       ]
     },
     {
+      "id": "cw_13666631",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【YouTubeディレクター】エンタメ系YouTube・経験者優遇｜時給¥2,500～",
+      "url": "https://crowdworks.jp/public/jobs/13666631",
+      "description": "【YouTubeディレクター】エンタメ系YouTube・経験者優遇｜時給¥2,500～ ご覧いただきありがとうございます！ 現在、エンタメ性の高いYouTubeチャンネルの制作体制強化に伴い、YouTubeディレクターを募集し...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 3000,
+      "reward_label": "時給 2,000円 〜 3,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-17 09:57",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13622448",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5718,6 +5717,34 @@
       ]
     },
     {
+      "id": "cw_13667191",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【完全在宅・編集不要】YouTubeチャンネルの運営ディレクター募集【継続あり】",
+      "url": "https://crowdworks.jp/public/jobs/13667191",
+      "description": "ご覧いただきありがとうございます。 自社で運営しているYouTubeチャンネル（長尺）の運営ディレクターを募集します。 動画編集の実作業は別の編集者に依頼しているため、企画リサーチ・編集者への指示出し・初稿チェック・サムネイル...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 20,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-16 23:43",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13601867",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5905,36 +5932,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-10-27 18:42",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13553208",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【動画編集者募集】YouTubeショート(縦型)動画の制作｜フルリモート・継続依頼あり",
-      "url": "https://crowdworks.jp/public/jobs/13553208",
-      "description": "ご覧いただきありがとうございます！ 今回は、YouTubeリールで使用するショート(縦型)動画の 制作(編集)集を担当していただける方を募集します。 動画制作を通じて、視聴者に伝わりやすく、 テンポのよいコンテンツを一...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "youtube_video",
-        "video_creation",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 22,
-      "days_left": 7,
-      "deadline_label": "残り7日",
-      "is_closed": false,
-      "posted_at": "2026-10-26 10:58",
       "match_score": 88,
       "tags": [
         "高単価5万+",
