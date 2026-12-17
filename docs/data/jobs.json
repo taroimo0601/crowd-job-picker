@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-17 11:04",
+  "updated_at": "2026-12-17 19:49",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 84,
-    "ng_keyword_count": 1,
-    "total_excluded": 85
+    "closed_count": 82,
+    "ng_keyword_count": 0,
+    "total_excluded": 82
   },
   "password_required": false,
   "password_hash": "",
@@ -1291,6 +1291,33 @@
       "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-12-09 15:36",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13668138",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【獣医師募集】動物の健康を支える知識をもっと多くの人へ！オンライン講師・動画出演",
+      "url": "https://crowdworks.jp/public/jobs/13668138",
+      "description": "＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝＝ 🐾 獣医師として培ってきた専門知識を、 もっと多くの飼い主さんや、動物について学ぶ方々のために活かしませんか？ 今回募集するのは、 ペット整体や動物の...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 300000,
+      "reward_max": 300000,
+      "reward_label": "300,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-17 16:08",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -5908,34 +5935,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13563995",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【企業案件】継続案件・大量発注YouTubeチャンネル編集メンバー【動画編集】",
-      "url": "https://crowdworks.jp/public/jobs/13563995",
-      "description": "※チャンネル立上げメンバーあるいは、既存動画編集メンバー募集となります。 【 概要 】 youtubeの動画編集 文字入力、音声カット、BGMなど基本操作多めです！ 【 依頼内容 】 お仕事に依頼は以下の通りとな...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 11,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-10-27 18:42",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
       ]
     }
   ]
