@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 10:16",
+  "updated_at": "2026-12-18 19:23",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 84,
@@ -655,6 +655,35 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-20 11:03",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13665792",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【未経験可】企業チャンネルの\"YouTubeディレクター\"を大募集！【20代活躍中・複数案件の継続依頼可能】｜SNS運用経験歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13665792",
+      "description": "【概要】 ビーヘルシーでは、案件が急増しているため、法人クライアントのYouTubeチャンネルを「企画・台本・撮影・効果検証・改善提案」まで一貫して担当するディレクターを大募集しています！ クライアントの事業課題を理解し、目標...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 100000,
+      "reward_max": 150000,
+      "reward_label": "100,000円 〜 150,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-18 15:18",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -2096,6 +2125,34 @@
       "tags": [
         "高単価5万+",
         "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13669976",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【青天井で昇給可能】オンラインスクール運営事務＆編集スタッフ募集【フルリモート】",
+      "url": "https://crowdworks.jp/public/jobs/13669976",
+      "description": "事業拡大に伴い、オンラインスクールの運営を支える 「事務×動画編集」の長期パートナーを募集します。 「継続案件で安定して稼ぎたい」 「動画編集の単発案件だけでは収入が伸びない」 「年商2億円規模の企業でビジネスを学びながら...",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-18 15:24",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "継続案件"
       ]
     },
     {
@@ -4628,35 +4685,6 @@
       ]
     },
     {
-      "id": "cw_13663552",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【1案件3〜6万円／継続案件あり】美容系YouTubeメディアの女性カメラマン募集！機材貸出可能◎",
-      "url": "https://crowdworks.jp/public/jobs/13663552",
-      "description": "ご覧いただきありがとうございます！ 弊社では密着ドキュメンタリーや、外ロケなどの制作に力を入れており、 一緒に作品を作っていただける女性カメラマンの方を探しております！ 【撮影内容】 ・インフルエンサーの1日密着 ・...",
-      "category": "video_shooting",
-      "subcategories": [
-        "video_shooting",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 2,
-      "deadline_label": "残り2日",
-      "is_closed": false,
-      "posted_at": "2026-12-15 15:06",
-      "match_score": 94,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "継続案件"
-      ]
-    },
-    {
       "id": "cw_13665581",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4679,36 +4707,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-16 13:49",
-      "match_score": 94,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13669495",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "VrewもしくはPremire Pro使用！YouTube動画編集者さま募集！【長期・副業・主婦歓迎】",
-      "url": "https://crowdworks.jp/public/jobs/13669495",
-      "description": "募集を見て頂きありがとうございます！ 今回は、事業拡大に伴い YouTube動画編集者様を募集 いたします。 【作業の概要】 ・こちらで用意するシナリオに基づき、動画を作成していただきます。 ・字幕・AI音声生成・...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "ar_vr",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-18 09:56",
       "match_score": 94,
       "tags": [
         "単価2万+",
@@ -5608,6 +5606,33 @@
       ]
     },
     {
+      "id": "cw_13669972",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月収50万円可能】オンラインスクール運営事務×動画編集スタッフ募集【フルリモート】",
+      "url": "https://crowdworks.jp/public/jobs/13669972",
+      "description": "弊社は現在、年商2億円規模の事業をさらに拡大しており、 オンラインスクールの運営事務をメインにスポットでの動画・画像編集をご担当いただけるスタッフを募集しております。 普段は受講生対応や資料作成などの事務業務を中心にお任せし、...",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-18 15:24",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "cw_13573588",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5907,33 +5932,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-03 23:09",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13571779",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【フルリモート・継続案件】密着・スポーツ・不動産動画の編集者募集｜映像制作・SNSマーケ出身者歓迎",
-      "url": "https://crowdworks.jp/public/jobs/13571779",
-      "description": "映像制作とSNSマーケティングを軸にした株式会社QUIRIO（創業3期目）で、映像事業の動画編集を担当してくださる方を募集します。 当社は、次の分野の動画を手がけています。 ① 密着動画の企画・制作 ② スポーツチームの...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 28,
-      "days_left": 8,
-      "deadline_label": "残り8日",
-      "is_closed": false,
-      "posted_at": "2026-10-30 16:55",
       "match_score": 88,
       "tags": [
         "高単価5万+",
