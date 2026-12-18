@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 19:23",
+  "updated_at": "2026-12-19 02:59",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 84,
+    "closed_count": 87,
     "ng_keyword_count": 1,
-    "total_excluded": 85
+    "total_excluded": 88
   },
   "password_required": false,
   "password_hash": "",
@@ -679,9 +679,9 @@
       "reward_max": 150000,
       "reward_label": "100,000円 〜 150,000円",
       "is_unspecified": false,
-      "proposals": 1,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "proposals": 2,
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-18 15:18",
       "match_score": 99,
@@ -1009,6 +1009,35 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-11-29 11:42",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13670824",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【女性限定・時給5,000円〜】情報発信系のYouTubeの女性出演者募集｜台本あり・未経験歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13670824",
+      "description": "新しく作るYouTubeチャンネルで、継続して出演いただける女性を募集しています！ 日常生活に役立つ情報をお届けしているチャンネルで、新しく「顔」となってくださる方を探しています。単発ではなく、長期的に一緒にチャンネルを育ててい...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-18 22:04",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -2143,9 +2172,9 @@
       "reward_max": 200000,
       "reward_label": "150,000円 〜 200,000円",
       "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "proposals": 6,
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-18 15:24",
       "match_score": 94,
@@ -4761,8 +4790,8 @@
       "reward_label": "27,500円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-14 13:43",
       "match_score": 94,
@@ -5143,8 +5172,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-14 13:33",
       "match_score": 90,
@@ -5603,33 +5632,6 @@
         "高単価5万+",
         "継続案件",
         "急募"
-      ]
-    },
-    {
-      "id": "cw_13669972",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【月収50万円可能】オンラインスクール運営事務×動画編集スタッフ募集【フルリモート】",
-      "url": "https://crowdworks.jp/public/jobs/13669972",
-      "description": "弊社は現在、年商2億円規模の事業をさらに拡大しており、 オンラインスクールの運営事務をメインにスポットでの動画・画像編集をご担当いただけるスタッフを募集しております。 普段は受講生対応や資料作成などの事務業務を中心にお任せし、...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 150000,
-      "reward_max": 200000,
-      "reward_label": "150,000円 〜 200,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-12-18 15:24",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
       ]
     },
     {
