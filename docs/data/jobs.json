@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 03:14",
+  "updated_at": "2026-12-18 10:16",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 84,
@@ -4687,6 +4687,36 @@
       ]
     },
     {
+      "id": "cw_13669495",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "VrewもしくはPremire Pro使用！YouTube動画編集者さま募集！【長期・副業・主婦歓迎】",
+      "url": "https://crowdworks.jp/public/jobs/13669495",
+      "description": "募集を見て頂きありがとうございます！ 今回は、事業拡大に伴い YouTube動画編集者様を募集 いたします。 【作業の概要】 ・こちらで用意するシナリオに基づき、動画を作成していただきます。 ・字幕・AI音声生成・...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "ar_vr",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-18 09:56",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5908,33 +5938,6 @@
       "tags": [
         "高単価5万+",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13564885",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【完全在宅・時給1,540円〜】カー用品・キャンプ用品の広告動画・画像制作｜どちらかの経験でOK◎改善提案も歓迎✨",
-      "url": "https://crowdworks.jp/public/jobs/13564885",
-      "description": "＼ ＼ カー用品・キャンプ用品ブランドの広告クリエイティブを、あなたの手で ／／ Facebook・Instagram・Amazon広告で使用する 動画または画像クリエイティブの制作をお任せできる方を募集しています✨...",
-      "category": "ad_video",
-      "subcategories": [
-        "ad_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 7,
-      "days_left": 4,
-      "deadline_label": "残り4日",
-      "is_closed": false,
-      "posted_at": "2026-10-28 08:23",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
       ]
     }
   ]
