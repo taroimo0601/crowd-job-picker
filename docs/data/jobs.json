@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-19 10:03",
+  "updated_at": "2026-12-19 18:53",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 87,
-    "ng_keyword_count": 1,
-    "total_excluded": 88
+    "ng_keyword_count": 2,
+    "total_excluded": 89
   },
   "password_required": false,
   "password_hash": "",
@@ -1038,6 +1038,35 @@
       "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-12-18 22:04",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13671533",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【経験者限定・編集不要】長尺YouTubeディレクター募集｜企画・編集者管理（長期・完全在宅）",
+      "url": "https://crowdworks.jp/public/jobs/13671533",
+      "description": "ご覧いただきありがとうございます。 自社で運営しているYouTubeチャンネル（長尺）の運営ディレクターを募集します。 動画編集の実作業は別の編集者に依頼しているため、企画リサーチ・編集者への指示出し・初稿チェック・サムネイル...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-19 14:28",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -2182,6 +2211,34 @@
         "高単価5万+",
         "低倍率",
         "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13671685",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【時給2000円~】ファンククラブのディレクターのお仕事！",
+      "url": "https://crowdworks.jp/public/jobs/13671685",
+      "description": "ーーー 概要 ーーー 現在、TikTok・YouTube・Instagram・Xを活用してファンクラブ（MyFans / Fantiaなど）で収益化を行っております。 アカウントは複数アカウントあるので既存アカウントのサポ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-19 17:00",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
       ]
     },
     {
@@ -5882,62 +5939,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13582052",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【月30本以上ご依頼可能】ショート動画の編集メンバー募集",
-      "url": "https://crowdworks.jp/public/jobs/13582052",
-      "description": "はじめまして。 現在、事業拡大に伴い、ショート動画編集メンバーを募集しています。 単なる編集の外注ではなく、事業の成長を一緒に作っていける方を探しています。 ━━━━━━━━━━━━━━━ 【 依頼内容 】 ━━━━...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-11-05 01:13",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13579587",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【企業案件】継続案件・大量発注YouTubeチャンネル編集メンバー【動画編集】",
-      "url": "https://crowdworks.jp/public/jobs/13579587",
-      "description": "※チャンネル立上げメンバーあるいは、既存動画編集メンバー募集となります。 【 概要 】 youtubeの動画編集 文字入力、音声カット、BGMなど基本操作多めです！ 【 依頼内容 】 お仕事に依頼は以下の通りとな...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 9,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-11-03 23:09",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
       ]
     }
   ]
