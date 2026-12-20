@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 00:23",
+  "updated_at": "2026-12-20 09:32",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 94,
@@ -2211,34 +2211,6 @@
         "高単価5万+",
         "低倍率",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13671685",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【時給2000円~】ファンククラブのディレクターのお仕事！",
-      "url": "https://crowdworks.jp/public/jobs/13671685",
-      "description": "ーーー 概要 ーーー 現在、TikTok・YouTube・Instagram・Xを活用してファンクラブ（MyFans / Fantiaなど）で収益化を行っております。 アカウントは複数アカウントあるので既存アカウントのサポ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 150000,
-      "reward_max": 200000,
-      "reward_label": "150,000円 〜 200,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-12-19 17:00",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
       ]
     },
     {
@@ -5602,6 +5574,34 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-12-06 17:50",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
+      "id": "cw_13671685",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【時給2000円~】ファンククラブのディレクターのお仕事！",
+      "url": "https://crowdworks.jp/public/jobs/13671685",
+      "description": "ーーー 概要 ーーー 現在、TikTok・YouTube・Instagram・Xを活用してファンクラブ（MyFans / Fantiaなど）で収益化を行っております。 アカウントは複数アカウントあるので既存アカウントのサポ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 200000,
+      "reward_label": "150,000円 〜 200,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-19 17:00",
       "match_score": 88,
       "tags": [
         "高単価5万+",
