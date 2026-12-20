@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-20 09:32",
+  "updated_at": "2026-12-20 14:56",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 94,
+    "closed_count": 90,
     "ng_keyword_count": 0,
-    "total_excluded": 94
+    "total_excluded": 90
   },
   "password_required": false,
   "password_hash": "",
@@ -1062,7 +1062,7 @@
       "reward_max": 100000,
       "reward_label": "50,000円 〜 100,000円",
       "is_unspecified": false,
-      "proposals": 0,
+      "proposals": 1,
       "days_left": 13,
       "deadline_label": "残り13日",
       "is_closed": false,
@@ -4773,6 +4773,34 @@
       ]
     },
     {
+      "id": "cw_13672481",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【提携クリエイター募集】ショート動画ディレクター｜撮影1日4万円・半日3万円",
+      "url": "https://crowdworks.jp/public/jobs/13672481",
+      "description": "はじめまして。 企業やブランド、タレント・アスリートのSNS向けショート動画（縦型）の撮影現場を任せられるディレクターを、提携クリエイターとして募集します。 案件が入るたびにお声がけし、継続してお仕事をご一緒できる方を探しています...",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-20 12:32",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5176,35 +5204,6 @@
       "days_left": 7,
       "deadline_label": "募集中",
       "posted_at": "2026-12-09 06:48",
-      "match_score": 90,
-      "tags": [
-        "時給制",
-        "高時給2,000円+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13659052",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【スマホ撮影のみ】SNS・YouTubeの撮影スタッフ募集｜時給2,000円（日給16,000円目安）｜週1日〜",
-      "url": "https://crowdworks.jp/public/jobs/13659052",
-      "description": "YouTubeやSNSに投稿する動画の撮影を担当してくださる方を探しています。 撮影はすべてスマホで行います。一眼カメラなどの機材経験は必要ありません。 ■ この仕事のポイント ・スマホ撮影のみ（一眼・プロ機材の経験不要） ...",
-      "category": "video_shooting",
-      "subcategories": [
-        "video_shooting",
-        "youtube_video"
-      ],
-      "reward_type": "hourly",
-      "reward_min": 2000,
-      "reward_max": 3000,
-      "reward_label": "時給 2,000円 〜 3,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 7,
-      "deadline_label": "残り7日",
-      "is_closed": false,
-      "posted_at": "2026-12-14 13:33",
       "match_score": 90,
       "tags": [
         "時給制",
