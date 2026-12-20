@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:56",
+  "updated_at": "2026-12-20 22:04",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 90,
@@ -2101,6 +2101,34 @@
       ]
     },
     {
+      "id": "cw_13672888",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【時給2000円~】ファンククラブのディレクターのお仕事！",
+      "url": "https://crowdworks.jp/public/jobs/13672888",
+      "description": "ーーー 概要 ーーー 現在、TikTok・YouTube・Instagram・Xを活用してファンクラブ（MyFans / Fantiaなど）で収益化を行っております。 アカウントは複数アカウントあるので既存アカウントのサポ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-20 19:53",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "mw_37093",
       "platform": "mamaworks",
       "platform_name": "ママワークス",
@@ -3795,6 +3823,33 @@
       ]
     },
     {
+      "id": "cc_8ceb1abff1",
+      "platform": "coconala",
+      "platform_name": "ココナラ（公開依頼）",
+      "title": "【月3〜4万円・長期継続】女性K-POPアイドル好き歓迎！リール動画の企画・制作",
+      "url": "https://coconala.com/requests/5442024",
+      "description": "【月3〜4万円・長期継続】女性K-POPアイドル好き歓迎！リール動画の企画・制作",
+      "category": "tiktok_short",
+      "subcategories": [
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 40000,
+      "reward_max": 40000,
+      "reward_label": "40,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "募集中",
+      "posted_at": "2026-12-20 22:05",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13552909",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -4773,34 +4828,6 @@
       ]
     },
     {
-      "id": "cw_13672481",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【提携クリエイター募集】ショート動画ディレクター｜撮影1日4万円・半日3万円",
-      "url": "https://crowdworks.jp/public/jobs/13672481",
-      "description": "はじめまして。 企業やブランド、タレント・アスリートのSNS向けショート動画（縦型）の撮影現場を任せられるディレクターを、提携クリエイターとして募集します。 案件が入るたびにお声がけし、継続してお仕事をご一緒できる方を探しています...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 30000,
-      "reward_max": 50000,
-      "reward_label": "30,000円 〜 50,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-20 12:32",
-      "match_score": 94,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)",
-        "継続案件"
-      ]
-    },
-    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5232,6 +5259,35 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-17 09:57",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13672675",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【JURAFURNITURE】空間デザイン・インテリアの魅力を伝える動画カメラマン募集",
+      "url": "https://crowdworks.jp/public/jobs/13672675",
+      "description": "【会社紹介】 株式会社jfworkは、JURAFURNITURE（ジュラファニチャー）というブランドを展開し、店舗デザイン・内装施工・リノベーション・インテリアなど、空間づくりを手掛けています。 今回、ブランドの世界観や魅力を映像...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting",
+        "corporate_pr"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 3000,
+      "reward_label": "時給 2,000円 〜 3,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-20 18:11",
       "match_score": 90,
       "tags": [
         "時給制",
@@ -5882,62 +5938,6 @@
       "tags": [
         "高単価5万+",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13601867",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【NARUTO好き大歓迎！】YouTube動画の編集者さんを大募集！早期単価アップあり／ご自身のペースでOK！",
-      "url": "https://crowdworks.jp/public/jobs/13601867",
-      "description": "募集要項をご覧いただきありがとうございます！ 現在は主に、漫画「NARUTO」の考察・解説動画を編集していただける方を大募集中です！ 【当案件の魅力】 ①NARUTO界隈を盛り上げるお仕事 みなさまが作ってくださる動画...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "ar_vr"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 6,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-11-13 19:34",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13595735",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【完全在宅・時給1,540円〜】カー用品・キャンプ用品の広告動画・画像制作｜どちらかの経験でOK◎改善提案も歓迎✨",
-      "url": "https://crowdworks.jp/public/jobs/13595735",
-      "description": "＼ ＼ カー用品・キャンプ用品ブランドの広告クリエイティブを、あなたの手で ／／ Facebook・Instagram・Amazon広告で使う 商品の魅力を伝える広告動画（カット割り・テロップ入れなど）や 広告...",
-      "category": "ad_video",
-      "subcategories": [
-        "ad_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-11-11 00:44",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
       ]
     }
   ]
