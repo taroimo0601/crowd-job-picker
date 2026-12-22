@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-22 04:41",
+  "updated_at": "2026-12-22 12:04",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 89,
-    "ng_keyword_count": 1,
-    "total_excluded": 90
+    "closed_count": 87,
+    "ng_keyword_count": 2,
+    "total_excluded": 89
   },
   "password_required": false,
   "password_hash": "",
@@ -2117,7 +2117,7 @@
       "reward_max": 250000,
       "reward_label": "200,000円 〜 250,000円",
       "is_unspecified": false,
-      "proposals": 1,
+      "proposals": 3,
       "days_left": 14,
       "deadline_label": "残り14日",
       "is_closed": false,
@@ -5915,30 +5915,30 @@
       ]
     },
     {
-      "id": "cw_13631226",
+      "id": "cw_13675405",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
-      "title": "Youtubeチャンネルディレクター【毎月固定・リモート・インセンティブあり】",
-      "url": "https://crowdworks.jp/public/jobs/13631226",
-      "description": "【 依頼内容・作業ボリューム 】 弊社Youtubeチャンネルのディレクションを行っていただける方を探しています。 月10～15本程度、一本10分程度の動画になります。 ①調査：類似チャンネルなどを調査し、動画のテーマを選定...",
+      "title": "YouTubeチャンネル運営・動画企画制作担当募集",
+      "url": "https://crowdworks.jp/public/jobs/13675405",
+      "description": "◆募集の概要 私たちオーガニックサイエンスは、「マグネシウムの素晴らしさを社会に根付かせる」というビジョンのもと、 マグネシウム製品の研究・開発・販売を行っているヘルスケア企業です。 これまで主力商品である「MG-LIPO（マグ...",
       "category": "youtube_video",
       "subcategories": [
         "youtube_video"
       ],
       "reward_type": "fixed",
-      "reward_min": 82500,
-      "reward_max": 82500,
-      "reward_label": "82,500円",
+      "reward_min": 100000,
+      "reward_max": 150000,
+      "reward_label": "100,000円 〜 150,000円",
       "is_unspecified": false,
-      "proposals": 17,
+      "proposals": 5,
       "days_left": 13,
       "deadline_label": "残り13日",
       "is_closed": false,
-      "posted_at": "2026-11-29 22:43",
+      "posted_at": "2026-12-22 09:32",
       "match_score": 88,
       "tags": [
         "高単価5万+",
-        "継続案件"
+        "低倍率"
       ]
     }
   ]
