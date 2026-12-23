@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 04:49",
+  "updated_at": "2026-12-23 10:58",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 89,
-    "ng_keyword_count": 0,
-    "total_excluded": 89
+    "ng_keyword_count": 2,
+    "total_excluded": 91
   },
   "password_required": false,
   "password_hash": "",
@@ -1075,6 +1075,35 @@
       ]
     },
     {
+      "id": "cw_13678160",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【女性限定・時給6,000円〜 ＊知識不要！】YouTubeの女性出演者募集（情報発信系YouToube）｜台本あり・未経験歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13678160",
+      "description": "新しく作るYouTubeチャンネルで、継続して出演いただける女性を募集しています！ 日常生活に役立つ情報をお届けしているチャンネルで、新しく「顔」となってくださる方を探しています。単発ではなく、長期的に一緒にチャンネルを育ててい...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-23 10:14",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13633473",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1661,60 +1690,6 @@
         "高単価5万+",
         "低倍率",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13646140",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【未経験可/月25万〜】トップクラスのWebマーケを実践で習得！手厚いOJTありのYouTubeディレクター",
-      "url": "https://crowdworks.jp/public/jobs/13646140",
-      "description": "ご覧いただきありがとうございます！ 弊社は世界3拠点にて、YouTube事業、システム開発等を手掛けるWebマーケティング企業です。 集客からセールスまで完全に自社内製化しており、業界トップクラスの利益率と盤石な経営基盤を確立して...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 250000,
-      "reward_max": 300000,
-      "reward_label": "250,000円 〜 300,000円",
-      "is_unspecified": false,
-      "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-07 11:34",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13646138",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【フルコミット限定】月給25万円＋インセンティブ／世界3拠点WEB会社でSNSショート動画の運用ディレクター募集",
-      "url": "https://crowdworks.jp/public/jobs/13646138",
-      "description": "◆◇ はじめに：本募集のポイント ◇◆ 1. 【安定＋還元】月額25万円（最低保証）＋ アカウント成果に応じた「歩合給（インセンティブ）」支給！ 2. 【自社案件】集客〜セールスまで完全自社内製化。強固な経営基盤のもと、裁量を持っ...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 250000,
-      "reward_max": 300000,
-      "reward_label": "250,000円 〜 300,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-07 11:34",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
       ]
     },
     {
@@ -5941,6 +5916,34 @@
       "tags": [
         "高単価5万+",
         "低倍率"
+      ]
+    },
+    {
+      "id": "lc_vid_05",
+      "platform": "lancers",
+      "platform_name": "ランサーズ",
+      "title": "【Vyond / キャラクターアニメーション】研修・eラーニング講座用のアニメーション解説動画制作（全5本）",
+      "url": "https://www.lancers.jp/work/search/multimedia/movie?open=1&keyword=Vyond+%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+      "description": "社内コンプライアンス研修向けのわかりやすいキャラクターアニメーション動画制作です。ナレーション音声と台本はご支給いたします。",
+      "category": "character_animation",
+      "subcategories": [
+        "character_animation",
+        "char_animation_prod",
+        "corporate_pr"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 40000,
+      "reward_max": 75000,
+      "reward_label": "40,000円 〜 75,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "posted_at": "2026-12-23 10:58",
+      "match_score": 88,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)"
       ]
     }
   ]
