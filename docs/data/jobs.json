@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 20:13",
+  "updated_at": "2026-12-24 04:28",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 89,
+    "closed_count": 90,
     "ng_keyword_count": 1,
-    "total_excluded": 90
+    "total_excluded": 91
   },
   "password_required": false,
   "password_hash": "",
@@ -4933,8 +4933,8 @@
       "reward_label": "27,500円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 5,
-      "deadline_label": "残り5日",
+      "days_left": 4,
+      "deadline_label": "残り4日",
       "is_closed": false,
       "posted_at": "2026-12-14 13:43",
       "match_score": 94,
