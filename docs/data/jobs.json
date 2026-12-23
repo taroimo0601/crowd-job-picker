@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-23 10:58",
+  "updated_at": "2026-12-23 20:13",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 89,
-    "ng_keyword_count": 2,
-    "total_excluded": 91
+    "ng_keyword_count": 1,
+    "total_excluded": 90
   },
   "password_required": false,
   "password_hash": "",
@@ -1104,6 +1104,34 @@
       ]
     },
     {
+      "id": "cw_13678311",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月額5万～30万円／長期継続】SNS運用・ディレクション担当者募集｜YouTube｜リモートOK・東京都内への出社あり",
+      "url": "https://crowdworks.jp/public/jobs/13678311",
+      "description": "数ある募集の中からご覧いただき、ありがとうございます。 弊社では、公務員採用試験対策を専門とする「FFS®消防士ゼミナール」を運営しております。 このたび、新たに警察官採用試験対策コースを立ち上げるにあたり、SNSの運用・管理...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 300000,
+      "reward_label": "50,000円 〜 300,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-23 13:01",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13633473",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -2126,6 +2154,33 @@
       "deadline_label": "残り14日",
       "is_closed": false,
       "posted_at": "2026-12-22 01:49",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13678263",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月20万円〜・未経験歓迎】YouTubeディレクター募集｜1ヶ月の超実践型研修あり",
+      "url": "https://crowdworks.jp/public/jobs/13678263",
+      "description": "私たちはこれまでに、立ち上げた8つのYouTubeチャンネルすべてを、3ヶ月以内に登録者数1万人まで伸ばしてきました。 そこで培った知見をもとに、次は1チャンネルで月1,000万円以上の売上を目指します。この目標に一緒に挑む...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 200000,
+      "reward_max": 250000,
+      "reward_label": "200,000円 〜 250,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-23 13:00",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -5809,6 +5864,34 @@
       ]
     },
     {
+      "id": "cw_13678328",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【撮影・編集／報酬10万円＋税】採用YouTube用の社員密着動画制作｜撮影・編集・サムネイル制作まで対応できる方募集！",
+      "url": "https://crowdworks.jp/public/jobs/13678328",
+      "description": "数ある募集の中からご覧いただき、ありがとうございます。 LSIGN POST株式会社です。 この度、弊社の採用活動強化に伴い、社員の一日密着動画の撮影から編集、サムネイル制作まで一貫してご対応いただける方を1名募集いたします。...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_creation"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 110000,
+      "reward_max": 110000,
+      "reward_label": "110,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-23 11:51",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率"
+      ]
+    },
+    {
       "id": "cw_13573588",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5862,88 +5945,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13654113",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【月10万も可】 2chショートのYouTube編集【主婦さん大歓迎/継続可】",
-      "url": "https://crowdworks.jp/public/jobs/13654113",
-      "description": "本案件では YouTube2chショートの編集ができる方を募集しています！ マニュアル完備なので、すぐに作業スタート可能です。 月間1億再生近くまでいったチャンネルでの編集になります！ 経験者ではない方はご遠慮ください。 ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 100000,
-      "reward_max": 100000,
-      "reward_label": "100,000円",
-      "is_unspecified": false,
-      "proposals": 12,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-12-10 15:58",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13664335",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【固定+レベシェア】AIでほぼ自動｜収益化済みTikTokアカウントの運用ディレクター募集！1日30分〜1時間",
-      "url": "https://crowdworks.jp/public/jobs/13664335",
-      "description": "この度、TikTokの運用ディレクターを募集させていただきたいと思います。 弊社がご用意する収益化済みのTikTokアカウントを、AIで動画をほぼ自動で作る仕組みを使って運用していただくお仕事です。 TikTokで副業を始めた...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 100000,
-      "reward_max": 150000,
-      "reward_label": "100,000円 〜 150,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-12-16 10:27",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "lc_vid_05",
-      "platform": "lancers",
-      "platform_name": "ランサーズ",
-      "title": "【Vyond / キャラクターアニメーション】研修・eラーニング講座用のアニメーション解説動画制作（全5本）",
-      "url": "https://www.lancers.jp/work/search/multimedia/movie?open=1&keyword=Vyond+%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
-      "description": "社内コンプライアンス研修向けのわかりやすいキャラクターアニメーション動画制作です。ナレーション音声と台本はご支給いたします。",
-      "category": "character_animation",
-      "subcategories": [
-        "character_animation",
-        "char_animation_prod",
-        "corporate_pr"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 40000,
-      "reward_max": 75000,
-      "reward_label": "40,000円 〜 75,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "posted_at": "2026-12-23 10:58",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
       ]
     }
   ]
