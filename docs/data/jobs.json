@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:17",
+  "updated_at": "2026-12-24 20:13",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 88,
@@ -3030,6 +3030,34 @@
       ]
     },
     {
+      "id": "cw_13680896",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【AI活用×YouTube長尺編集】月4本〜・継続案件／1本4,000〜7,000円（テスト2,000円）",
+      "url": "https://crowdworks.jp/public/jobs/13680896",
+      "description": "YouTube長尺動画について、エージェント型AIを活用して編集していただける方を募集します。 AIによる下処理・効率化を取り入れつつ、視聴維持率や見やすさを担保して 長期的に関わっていただけるパートナーを探しています。 ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 100000,
+      "reward_max": 150000,
+      "reward_label": "100,000円 〜 150,000円",
+      "is_unspecified": false,
+      "proposals": 8,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-24 16:05",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "継続案件"
+      ]
+    },
+    {
       "id": "lc_vid_04",
       "platform": "lancers",
       "platform_name": "ランサーズ",
@@ -3936,34 +3964,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-15 11:28",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13680107",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "企業のアカウント運用者募集｜TikTok・Instagramリール・フィード（企画台本・撮影・編集）",
-      "url": "https://crowdworks.jp/public/jobs/13680107",
-      "description": "【概要】 企業様のSNS運用をお任せしたいです。 【場所】 東京になります！ 【依頼内容】 企画台本・撮影・編集・分析までお願いいたします。 ショート動画 月6本 フィード 月2本 【契約金額】 5〜8万...",
-      "category": "tiktok_short",
-      "subcategories": [
-        "tiktok_short",
-        "video_script"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 2,
-      "days_left": 2,
-      "deadline_label": "残り2日",
-      "is_closed": false,
-      "posted_at": "2026-12-24 09:49",
       "match_score": 94,
       "tags": [
         "高単価5万+",
