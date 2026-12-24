@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-24 20:13",
+  "updated_at": "2026-12-25 04:25",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 88,
-    "ng_keyword_count": 3,
-    "total_excluded": 91
+    "ng_keyword_count": 2,
+    "total_excluded": 90
   },
   "password_required": false,
   "password_hash": "",
@@ -1270,8 +1270,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -3027,34 +3027,6 @@
       "tags": [
         "高単価5万+",
         "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13680896",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【AI活用×YouTube長尺編集】月4本〜・継続案件／1本4,000〜7,000円（テスト2,000円）",
-      "url": "https://crowdworks.jp/public/jobs/13680896",
-      "description": "YouTube長尺動画について、エージェント型AIを活用して編集していただける方を募集します。 AIによる下処理・効率化を取り入れつつ、視聴維持率や見やすさを担保して 長期的に関わっていただけるパートナーを探しています。 ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 100000,
-      "reward_max": 150000,
-      "reward_label": "100,000円 〜 150,000円",
-      "is_unspecified": false,
-      "proposals": 8,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-24 16:05",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "低倍率",
-        "継続案件"
       ]
     },
     {
@@ -5022,8 +4994,8 @@
       "reward_label": "27,500円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 4,
-      "deadline_label": "残り4日",
+      "days_left": 3,
+      "deadline_label": "残り3日",
       "is_closed": false,
       "posted_at": "2026-12-14 13:43",
       "match_score": 94,
@@ -5950,6 +5922,33 @@
       "tags": [
         "高単価5万+",
         "低倍率"
+      ]
+    },
+    {
+      "id": "cw_13680896",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【AI活用×YouTube長尺編集】月4本〜・継続案件／1本4,000〜7,000円（テスト2,000円）",
+      "url": "https://crowdworks.jp/public/jobs/13680896",
+      "description": "YouTube長尺動画について、エージェント型AIを活用して編集していただける方を募集します。 AIによる下処理・効率化を取り入れつつ、視聴維持率や見やすさを担保して 長期的に関わっていただけるパートナーを探しています。 ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 100000,
+      "reward_max": 150000,
+      "reward_label": "100,000円 〜 150,000円",
+      "is_unspecified": false,
+      "proposals": 15,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-24 16:05",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
       ]
     }
   ]
