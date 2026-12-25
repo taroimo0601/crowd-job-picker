@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-25 04:25",
+  "updated_at": "2026-12-25 11:12",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 88,
-    "ng_keyword_count": 2,
-    "total_excluded": 90
+    "closed_count": 87,
+    "ng_keyword_count": 1,
+    "total_excluded": 88
   },
   "password_required": false,
   "password_hash": "",
@@ -5416,6 +5416,35 @@
       ]
     },
     {
+      "id": "cw_13681695",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【スマホ撮影のみ】SNS・YouTubeの撮影スタッフ募集｜時給2,000円（日給16,000円目安）｜週1日〜",
+      "url": "https://crowdworks.jp/public/jobs/13681695",
+      "description": "YouTubeやSNSに投稿する動画の撮影を担当してくださる方を探しています。 撮影はすべてスマホで行います。一眼カメラなどの機材経験は必要ありません。 ■ この仕事のポイント ・スマホ撮影のみ（一眼・プロ機材の経験不要） ...",
+      "category": "video_shooting",
+      "subcategories": [
+        "video_shooting",
+        "youtube_video"
+      ],
+      "reward_type": "hourly",
+      "reward_min": 2000,
+      "reward_max": 3000,
+      "reward_label": "時給 2,000円 〜 3,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 14,
+      "deadline_label": "残り14日",
+      "is_closed": false,
+      "posted_at": "2026-12-25 10:38",
+      "match_score": 90,
+      "tags": [
+        "時給制",
+        "高時給2,000円+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
       "id": "cw_13622448",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5922,33 +5951,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13680896",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【AI活用×YouTube長尺編集】月4本〜・継続案件／1本4,000〜7,000円（テスト2,000円）",
-      "url": "https://crowdworks.jp/public/jobs/13680896",
-      "description": "YouTube長尺動画について、エージェント型AIを活用して編集していただける方を募集します。 AIによる下処理・効率化を取り入れつつ、視聴維持率や見やすさを担保して 長期的に関わっていただけるパートナーを探しています。 ...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 100000,
-      "reward_max": 150000,
-      "reward_label": "100,000円 〜 150,000円",
-      "is_unspecified": false,
-      "proposals": 15,
-      "days_left": 13,
-      "deadline_label": "残り13日",
-      "is_closed": false,
-      "posted_at": "2026-12-24 16:05",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件"
       ]
     }
   ]
