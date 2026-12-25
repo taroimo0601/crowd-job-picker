@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 20:22",
+  "updated_at": "2026-12-26 04:13",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 87,
@@ -229,35 +229,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "cw_13682326",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【月額100万円】YouTube集客の戦略を企画・設計するCMO候補｜他SNSが得意な方も歓迎・稼働時間の拘束なし",
-      "url": "https://crowdworks.jp/public/jobs/13682326",
-      "description": "閲覧ありがとうございます 個人向けの教育サービスを運営しています。 YouTube集客の戦略を、企画・設計していただくCMO候補の方を1名募集します。 広告に頼るのではなく、発信から継続的に集客できる仕組みをつく...",
-      "category": "cm_pv_drama",
-      "subcategories": [
-        "cm_pv_drama",
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 1000000,
-      "reward_max": 1000000,
-      "reward_label": "1,000,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-25 14:43",
-      "match_score": 99,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)",
-        "継続案件"
-      ]
-    },
     {
       "id": "cw_13619282",
       "platform": "crowdworks",
@@ -1299,8 +1270,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 13,
-      "deadline_label": "残り13日",
+      "days_left": 12,
+      "deadline_label": "残り12日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -1308,6 +1279,35 @@
         "時給制",
         "高時給2,000円+",
         "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13682326",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【月額100万円】YouTube集客の戦略を企画・設計するCMO候補｜他SNSが得意な方も歓迎・稼働時間の拘束なし",
+      "url": "https://crowdworks.jp/public/jobs/13682326",
+      "description": "閲覧ありがとうございます 個人向けの教育サービスを運営しています。 YouTube集客の戦略を、企画・設計していただくCMO候補の方を1名募集します。 広告に頼るのではなく、発信から継続的に集客できる仕組みをつく...",
+      "category": "cm_pv_drama",
+      "subcategories": [
+        "cm_pv_drama",
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 1000000,
+      "reward_max": 1000000,
+      "reward_label": "1,000,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-25 14:43",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
         "継続案件"
       ]
     },
@@ -3105,8 +3105,8 @@
       "reward_label": "57,200円",
       "is_unspecified": false,
       "proposals": 1,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-25 12:20",
       "match_score": 94,
@@ -3997,63 +3997,6 @@
       "tags": [
         "高単価5万+",
         "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13683169",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【NARUTO好き大歓迎！】YouTube動画の編集者さんを大募集！AI編集歓迎／早期単価アップあり／ご自身のペースでOK！",
-      "url": "https://crowdworks.jp/public/jobs/13683169",
-      "description": "募集要項をご覧いただきありがとうございます！ 現在は主に、漫画「NARUTO」の考察・解説動画を編集していただける方を大募集中です！ 【当案件の魅力】 ①NARUTO界隈を盛り上げるお仕事 みなさまが作ってくださる動画...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "ar_vr"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 7,
-      "deadline_label": "残り7日",
-      "is_closed": false,
-      "posted_at": "2026-12-25 19:30",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "穴場(応募3件以下)"
-      ]
-    },
-    {
-      "id": "cw_13682955",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "フルリモート/月5万円〜｜就労継続支援B型事業所の動画編集フィードバック支援員／CapCut・Premiere",
-      "url": "https://crowdworks.jp/public/jobs/13682955",
-      "description": "※年末年始（12/29～1/3の間）は、ご返信が遅れる場合があります。あらかじめご了承ください。 ■概要 就労継続支援B型事業所の動画編集コースにて、利用者さんが制作した動画への【フィードバック作成】をお願いします。 「動画...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 8,
-      "days_left": 10,
-      "deadline_label": "残り10日",
-      "is_closed": false,
-      "posted_at": "2026-12-25 16:59",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "低倍率",
-        "継続案件",
-        "プロ編集ソフト"
       ]
     },
     {
@@ -5108,8 +5051,8 @@
       "reward_label": "27,500円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 3,
-      "deadline_label": "残り3日",
+      "days_left": 2,
+      "deadline_label": "残り2日",
       "is_closed": false,
       "posted_at": "2026-12-14 13:43",
       "match_score": 94,
@@ -5281,8 +5224,8 @@
       "reward_label": "時給 3,000円 〜 4,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-25 14:48",
       "match_score": 90,
@@ -5577,8 +5520,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 14,
-      "deadline_label": "残り14日",
+      "days_left": 13,
+      "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
@@ -5954,6 +5897,62 @@
       "tags": [
         "高単価5万+",
         "低倍率"
+      ]
+    },
+    {
+      "id": "cw_13682955",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "フルリモート/月5万円〜｜就労継続支援B型事業所の動画編集フィードバック支援員／CapCut・Premiere",
+      "url": "https://crowdworks.jp/public/jobs/13682955",
+      "description": "※年末年始（12/29～1/3の間）は、ご返信が遅れる場合があります。あらかじめご了承ください。 ■概要 就労継続支援B型事業所の動画編集コースにて、利用者さんが制作した動画への【フィードバック作成】をお願いします。 「動画...",
+      "category": "video_editing",
+      "subcategories": [
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 10,
+      "days_left": 9,
+      "deadline_label": "残り9日",
+      "is_closed": false,
+      "posted_at": "2026-12-25 16:59",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件",
+        "プロ編集ソフト"
+      ]
+    },
+    {
+      "id": "lc_vid_05",
+      "platform": "lancers",
+      "platform_name": "ランサーズ",
+      "title": "【Vyond / キャラクターアニメーション】研修・eラーニング講座用のアニメーション解説動画制作（全5本）",
+      "url": "https://www.lancers.jp/work/search/multimedia/movie?open=1&keyword=Vyond+%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+      "description": "社内コンプライアンス研修向けのわかりやすいキャラクターアニメーション動画制作です。ナレーション音声と台本はご支給いたします。",
+      "category": "character_animation",
+      "subcategories": [
+        "character_animation",
+        "char_animation_prod",
+        "corporate_pr"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 40000,
+      "reward_max": 75000,
+      "reward_label": "40,000円 〜 75,000円",
+      "is_unspecified": false,
+      "proposals": 3,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "posted_at": "2026-12-26 04:13",
+      "match_score": 88,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)"
       ]
     }
   ]
