@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 11:03",
+  "updated_at": "2026-12-26 19:50",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 86,
-    "ng_keyword_count": 1,
+    "closed_count": 87,
+    "ng_keyword_count": 0,
     "total_excluded": 87
   },
   "password_required": false,
@@ -1163,6 +1163,35 @@
       ]
     },
     {
+      "id": "cw_13683904",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【女性限定・時給5,000円〜】情報発信系のYouTubeの女性出演者募集｜台本あり・未経験歓迎",
+      "url": "https://crowdworks.jp/public/jobs/13683904",
+      "description": "新しく作るYouTubeチャンネルで、継続して出演いただける女性を募集しています！ 日常生活に役立つ情報をお届けしているチャンネルで、新しく「顔」となってくださる方を探しています。単発ではなく、長期的に一緒にチャンネルを育ててい...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_script"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 50000,
+      "reward_max": 100000,
+      "reward_label": "50,000円 〜 100,000円",
+      "is_unspecified": false,
+      "proposals": 0,
+      "days_left": 7,
+      "deadline_label": "残り7日",
+      "is_closed": false,
+      "posted_at": "2026-12-26 12:22",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13633473",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -1299,7 +1328,7 @@
       "reward_max": 1000000,
       "reward_label": "1,000,000円",
       "is_unspecified": false,
-      "proposals": 5,
+      "proposals": 7,
       "days_left": 13,
       "deadline_label": "残り13日",
       "is_closed": false,
@@ -5519,7 +5548,7 @@
       "reward_max": 3000,
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
-      "proposals": 0,
+      "proposals": 1,
       "days_left": 13,
       "deadline_label": "残り13日",
       "is_closed": false,
@@ -5900,33 +5929,6 @@
       ]
     },
     {
-      "id": "cw_13683758",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【登録者100万人超チャンネルが総監修】気づくと段取りしている方へ｜教養系YouTubeの進行サポート（まず1本・在宅）",
-      "url": "https://crowdworks.jp/public/jobs/13683758",
-      "description": "「あれ、どうなっていますか？」 その一言で、止まっていた仕事が動き出すことがあります。 予定を確認する。抜けに気づく。困っていそうな人に、先に声をかける。 うまくいくほど目立ちませんが、私たちが今いちばん必要としている力です...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 100000,
-      "reward_max": 150000,
-      "reward_label": "100,000円 〜 150,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-26 10:31",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
       "id": "cw_13682955",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5942,7 +5944,7 @@
       "reward_max": 100000,
       "reward_label": "50,000円 〜 100,000円",
       "is_unspecified": false,
-      "proposals": 12,
+      "proposals": 17,
       "days_left": 9,
       "deadline_label": "残り9日",
       "is_closed": false,
