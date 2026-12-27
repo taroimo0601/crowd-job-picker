@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27 19:58",
+  "updated_at": "2026-12-28 03:22",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 86,
+    "closed_count": 93,
     "ng_keyword_count": 0,
-    "total_excluded": 86
+    "total_excluded": 93
   },
   "password_required": false,
   "password_hash": "",
@@ -1299,8 +1299,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 11,
-      "deadline_label": "残り11日",
+      "days_left": 10,
+      "deadline_label": "残り10日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -5549,8 +5549,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 1,
-      "days_left": 12,
-      "deadline_label": "残り12日",
+      "days_left": 11,
+      "deadline_label": "残り11日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
