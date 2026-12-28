@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 21:51",
+  "updated_at": "2026-12-29 08:12",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 0,
-    "ng_keyword_count": 0,
-    "total_excluded": 0
+    "closed_count": 92,
+    "ng_keyword_count": 2,
+    "total_excluded": 94
   },
   "password_required": false,
   "password_hash": "",
@@ -1299,8 +1299,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 0,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -5549,8 +5549,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 1,
-      "days_left": 11,
-      "deadline_label": "残り11日",
+      "days_left": 10,
+      "deadline_label": "残り10日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
@@ -5614,6 +5614,35 @@
       "tags": [
         "高単価5万+",
         "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13685646",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "初心者OK！ ▶︎ TikTok・Instagram・YouTubeを使ったSNS集客・運用代行業務",
+      "url": "https://crowdworks.jp/public/jobs/13685646",
+      "description": "急募のため、SNS初心者も歓迎です！ 2027年、SNSで稼ぎたい方、大募集！！ 【 業務内容 】 TikTok Instagram YouTube（いずれか1つ）を使ったSNS集客業務に取り組んでいただきます。 主に...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "tiktok_short"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 500000,
+      "reward_max": 1000000,
+      "reward_label": "500,000円 〜 1,000,000円",
+      "is_unspecified": false,
+      "proposals": 5,
+      "days_left": 12,
+      "deadline_label": "残り12日",
+      "is_closed": false,
+      "posted_at": "2026-12-28 17:26",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "急募"
       ]
     },
     {
@@ -5792,6 +5821,34 @@
       ]
     },
     {
+      "id": "cw_13684428",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【専属動画編集者募集｜月額25〜30万円】SNS総フォロワー150万人超のチームで活躍しませんか？",
+      "url": "https://crowdworks.jp/public/jobs/13684428",
+      "description": "Instagram・YouTubeを中心に、美容・健康・ライフスタイル・エンターテインメントなど、幅広いジャンルのコンテンツを発信しています。 今回、さらなる事業拡大に伴い、長期的にチームの一員として活躍していただける専属動画編集者...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 250000,
+      "reward_max": 300000,
+      "reward_label": "250,000円 〜 300,000円",
+      "is_unspecified": false,
+      "proposals": 10,
+      "days_left": 11,
+      "deadline_label": "残り11日",
+      "is_closed": false,
+      "posted_at": "2026-12-28 17:00",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13672888",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5898,62 +5955,6 @@
       "tags": [
         "高単価5万+",
         "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13645227",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "🔥【3Dアニメーション動画編集者募集！】登録者18万人超・月間1億再生超えのYouTubeチャンネル！",
-      "url": "https://crowdworks.jp/public/jobs/13645227",
-      "description": "ご覧いただきありがとうございます！😊 現在、YouTubeチャンネルに投稿する3Dアニメーション動画の制作を担当していただける方を募集しています！ 当チャンネルは、 🎉チャンネル登録者数18万人超え！ 🚀月間再生数1億回超...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 180000,
-      "reward_max": 180000,
-      "reward_label": "180,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-12-06 17:50",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13682955",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "フルリモート/月5万円〜｜就労継続支援B型事業所の動画編集フィードバック支援員／CapCut・Premiere",
-      "url": "https://crowdworks.jp/public/jobs/13682955",
-      "description": "※年末年始（12/29～1/3の間）は、ご返信が遅れる場合があります。あらかじめご了承ください。 ■概要 就労継続支援B型事業所の動画編集コースにて、利用者さんが制作した動画への【フィードバック作成】をお願いします。 「動画...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 50000,
-      "reward_max": 100000,
-      "reward_label": "50,000円 〜 100,000円",
-      "is_unspecified": false,
-      "proposals": 19,
-      "days_left": 8,
-      "deadline_label": "残り8日",
-      "is_closed": false,
-      "posted_at": "2026-12-25 16:59",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "継続案件",
-        "プロ編集ソフト"
       ]
     }
   ]
