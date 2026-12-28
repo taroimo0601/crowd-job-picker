@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28 10:57",
+  "updated_at": "2026-12-28 21:51",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 90,
-    "ng_keyword_count": 1,
-    "total_excluded": 91
+    "closed_count": 0,
+    "ng_keyword_count": 0,
+    "total_excluded": 0
   },
   "password_required": false,
   "password_hash": "",
