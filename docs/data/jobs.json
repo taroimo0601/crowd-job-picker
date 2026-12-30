@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 20:36",
+  "updated_at": "2026-12-31 08:30",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 91,
@@ -427,6 +427,34 @@
       "deadline_label": "残り4日",
       "is_closed": false,
       "posted_at": "2026-10-28 22:29",
+      "match_score": 99,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13689548",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【長期メンバー募集】一緒にガチでエンタメ界のトップを取りにいきませんか？",
+      "url": "https://crowdworks.jp/public/jobs/13689548",
+      "description": "現在、エンタメ系YouTubeチャンネル「現実放送局」を運営しております。 ゲームの実写化や着ぐるみを活用したコメディ動画などを制作しており、直近のリアルスマブラシリーズ4作品では、合計約16万回再生を記録しております。 ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 160000,
+      "reward_max": 160000,
+      "reward_label": "160,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2026-12-30 23:00",
       "match_score": 99,
       "tags": [
         "高単価5万+",
@@ -1299,8 +1327,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 1,
-      "days_left": 8,
-      "deadline_label": "残り8日",
+      "days_left": 7,
+      "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -5549,8 +5577,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 9,
-      "deadline_label": "残り9日",
+      "days_left": 8,
+      "deadline_label": "残り8日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
@@ -5924,33 +5952,6 @@
       "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-11-04 23:40",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13614741",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "動画編集からディレクターへ",
-      "url": "https://crowdworks.jp/public/jobs/13614741",
-      "description": "【動画編集からディレクターへ】企画・撮影・編集・投稿・分析を担うD.LABO専属メンバー募集 はじめまして。株式会社D.LABOです。 私たちは「あなたらしくバズる」をスローガンに、企業や個人のSNS運用を支援しています。 ...",
-      "category": "video_editing",
-      "subcategories": [
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 200000,
-      "reward_max": 250000,
-      "reward_label": "200,000円 〜 250,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 14,
-      "deadline_label": "残り14日",
-      "is_closed": false,
-      "posted_at": "2026-11-20 15:07",
       "match_score": 88,
       "tags": [
         "高単価5万+",
