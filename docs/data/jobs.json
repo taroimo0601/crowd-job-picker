@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 08:30",
+  "updated_at": "2026-12-31 11:14",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 91,
-    "ng_keyword_count": 0,
+    "closed_count": 89,
+    "ng_keyword_count": 2,
     "total_excluded": 91
   },
   "password_required": false,
@@ -1326,7 +1326,7 @@
       "reward_max": 3000,
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
-      "proposals": 1,
+      "proposals": 2,
       "days_left": 7,
       "deadline_label": "残り7日",
       "is_closed": false,
@@ -2445,6 +2445,36 @@
         "高単価5万+",
         "低倍率",
         "継続案件"
+      ]
+    },
+    {
+      "id": "cw_13687358",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【1本15万円／継続案件】事業拡大につきモーショングラフィックスクリエイター募集｜ディレクション・After Effects制作",
+      "url": "https://crowdworks.jp/public/jobs/13687358",
+      "description": "数ある募集の中からご覧いただき、ありがとうございます！ この度、法人向けクリエイティブ事業の拡大に伴い、新たな映像制作パートナーを募集します。 せっかく映像制作の仕事をするのであれば、自分のアイデアやクリエイティブスキルを...",
+      "category": "motion_graphics",
+      "subcategories": [
+        "motion_graphics",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 165000,
+      "reward_label": "150,000円 〜 165,000円",
+      "is_unspecified": false,
+      "proposals": 4,
+      "days_left": 11,
+      "deadline_label": "残り11日",
+      "is_closed": false,
+      "posted_at": "2026-12-31 10:12",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "低倍率",
+        "継続案件",
+        "プロ編集ソフト"
       ]
     },
     {
@@ -5062,6 +5092,35 @@
       ]
     },
     {
+      "id": "cw_13689378",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "ビジネス系YouTubeチャンネルの編集者募集【テロップのみも可】",
+      "url": "https://crowdworks.jp/public/jobs/13689378",
+      "description": "【 依頼内容 】 ビジネス系YouTubeチャンネルの動画編集を、継続してお願いできる方を募集しています。 今回は、全工程を担当する方・一部工程のみを担当する方の両方を募集します。 一部工程から始めて、慣れてきたら担...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 30000,
+      "reward_max": 50000,
+      "reward_label": "30,000円 〜 50,000円",
+      "is_unspecified": false,
+      "proposals": 1,
+      "days_left": 6,
+      "deadline_label": "残り6日",
+      "is_closed": false,
+      "posted_at": "2026-12-31 10:38",
+      "match_score": 94,
+      "tags": [
+        "単価2万+",
+        "穴場(応募3件以下)",
+        "継続案件"
+      ]
+    },
+    {
       "id": "cw_13569160",
       "platform": "crowdworks",
       "platform_name": "クラウドワークス",
@@ -5898,60 +5957,6 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-20 19:53",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13572850",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【未経験OK・完全在宅】YouTubeの伸ばし方を学んで、将来フリーランスとして活躍したい方を募集！",
-      "url": "https://crowdworks.jp/public/jobs/13572850",
-      "description": "ご覧いただきありがとうございます！ 「将来は会社に依存せず、自分の力で仕事ができるようになりたい！」 「YouTubeの伸ばし方を学んで、専門的なスキルを身につけたい！」 「場所に縛られず、自由な働き方を目指したい！...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 200000,
-      "reward_max": 250000,
-      "reward_label": "200,000円 〜 250,000円",
-      "is_unspecified": false,
-      "proposals": 4,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "is_closed": false,
-      "posted_at": "2026-10-31 10:31",
-      "match_score": 88,
-      "tags": [
-        "高単価5万+",
-        "低倍率"
-      ]
-    },
-    {
-      "id": "cw_13581949",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【未経験OK・完全在宅】YouTubeの伸ばし方を学んで、スキルをつけ将来フリーランスとして活躍したい方を募集！",
-      "url": "https://crowdworks.jp/public/jobs/13581949",
-      "description": "ご覧いただきありがとうございます！ 「将来は会社に依存せず、自分の力で仕事ができるようになりたい！」 「YouTubeの伸ばし方を学んで、専門的なスキルを身につけたい！」 「場所に縛られず、自由な働き方を目指したい！...",
-      "category": "youtube_video",
-      "subcategories": [
-        "youtube_video"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 200000,
-      "reward_max": 250000,
-      "reward_label": "200,000円 〜 250,000円",
-      "is_unspecified": false,
-      "proposals": 5,
-      "days_left": 9,
-      "deadline_label": "残り9日",
-      "is_closed": false,
-      "posted_at": "2026-11-04 23:40",
       "match_score": 88,
       "tags": [
         "高単価5万+",
