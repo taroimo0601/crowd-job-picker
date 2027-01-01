@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01 05:26",
+  "updated_at": "2027-01-01 11:30",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 0,
-    "ng_keyword_count": 0,
-    "total_excluded": 0
+    "closed_count": 89,
+    "ng_keyword_count": 3,
+    "total_excluded": 92
   },
   "password_required": false,
   "password_hash": "",
@@ -1327,8 +1327,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 7,
-      "deadline_label": "残り7日",
+      "days_left": 6,
+      "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -2445,36 +2445,6 @@
         "高単価5万+",
         "低倍率",
         "継続案件"
-      ]
-    },
-    {
-      "id": "cw_13687358",
-      "platform": "crowdworks",
-      "platform_name": "クラウドワークス",
-      "title": "【1本15万円／継続案件】事業拡大につきモーショングラフィックスクリエイター募集｜ディレクション・After Effects制作",
-      "url": "https://crowdworks.jp/public/jobs/13687358",
-      "description": "数ある募集の中からご覧いただき、ありがとうございます！ この度、法人向けクリエイティブ事業の拡大に伴い、新たな映像制作パートナーを募集します。 せっかく映像制作の仕事をするのであれば、自分のアイデアやクリエイティブスキルを...",
-      "category": "motion_graphics",
-      "subcategories": [
-        "motion_graphics",
-        "video_editing"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 150000,
-      "reward_max": 165000,
-      "reward_label": "150,000円 〜 165,000円",
-      "is_unspecified": false,
-      "proposals": 8,
-      "days_left": 11,
-      "deadline_label": "残り11日",
-      "is_closed": false,
-      "posted_at": "2026-12-31 10:12",
-      "match_score": 94,
-      "tags": [
-        "高単価5万+",
-        "低倍率",
-        "継続案件",
-        "プロ編集ソフト"
       ]
     },
     {
@@ -5607,8 +5577,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 8,
-      "deadline_label": "残り8日",
+      "days_left": 7,
+      "deadline_label": "残り7日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
@@ -5932,6 +5902,35 @@
       "tags": [
         "高単価5万+",
         "低倍率"
+      ]
+    },
+    {
+      "id": "cw_13687358",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "【1本15万円／継続案件】事業拡大につきモーショングラフィックスクリエイター募集｜ディレクション・After Effects制作",
+      "url": "https://crowdworks.jp/public/jobs/13687358",
+      "description": "数ある募集の中からご覧いただき、ありがとうございます！ この度、法人向けクリエイティブ事業の拡大に伴い、新たな映像制作パートナーを募集します。 せっかく映像制作の仕事をするのであれば、自分のアイデアやクリエイティブスキルを...",
+      "category": "motion_graphics",
+      "subcategories": [
+        "motion_graphics",
+        "video_editing"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 150000,
+      "reward_max": 165000,
+      "reward_label": "150,000円 〜 165,000円",
+      "is_unspecified": false,
+      "proposals": 12,
+      "days_left": 10,
+      "deadline_label": "残り10日",
+      "is_closed": false,
+      "posted_at": "2026-12-31 10:12",
+      "match_score": 88,
+      "tags": [
+        "高単価5万+",
+        "継続案件",
+        "プロ編集ソフト"
       ]
     },
     {
