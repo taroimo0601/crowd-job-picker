@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 21:15",
+  "updated_at": "2027-01-02 05:41",
   "total_count": 200,
   "auto_excluded_stats": {
-    "closed_count": 88,
-    "ng_keyword_count": 3,
+    "closed_count": 89,
+    "ng_keyword_count": 2,
     "total_excluded": 91
   },
   "password_required": false,
@@ -1327,8 +1327,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
+      "days_left": 5,
+      "deadline_label": "残り5日",
       "is_closed": false,
       "posted_at": "2026-12-24 08:17",
       "match_score": 96,
@@ -2386,6 +2386,33 @@
       "deadline_label": "残り13日",
       "is_closed": false,
       "posted_at": "2026-12-08 23:38",
+      "match_score": 94,
+      "tags": [
+        "高単価5万+",
+        "穴場(応募3件以下)"
+      ]
+    },
+    {
+      "id": "cw_13691123",
+      "platform": "crowdworks",
+      "platform_name": "クラウドワークス",
+      "title": "一緒にエンタメでTOP狙いませんか？",
+      "url": "https://crowdworks.jp/public/jobs/13691123",
+      "description": "現在、エンタメ系YouTubeチャンネル「現実放送局」を運営しております。 ゲームの実写化や着ぐるみを活用したコメディ動画などを制作しており、直近のリアルスマブラシリーズ4作品では、合計約16万回再生を記録しております。 ...",
+      "category": "youtube_video",
+      "subcategories": [
+        "youtube_video"
+      ],
+      "reward_type": "fixed",
+      "reward_min": 160000,
+      "reward_max": 160000,
+      "reward_label": "160,000円",
+      "is_unspecified": false,
+      "proposals": 2,
+      "days_left": 13,
+      "deadline_label": "残り13日",
+      "is_closed": false,
+      "posted_at": "2027-01-01 23:28",
       "match_score": 94,
       "tags": [
         "高単価5万+",
@@ -5577,8 +5604,8 @@
       "reward_label": "時給 2,000円 〜 3,000円",
       "is_unspecified": false,
       "proposals": 2,
-      "days_left": 7,
-      "deadline_label": "残り7日",
+      "days_left": 6,
+      "deadline_label": "残り6日",
       "is_closed": false,
       "posted_at": "2026-12-25 10:38",
       "match_score": 90,
@@ -5921,9 +5948,9 @@
       "reward_max": 165000,
       "reward_label": "150,000円 〜 165,000円",
       "is_unspecified": false,
-      "proposals": 17,
-      "days_left": 10,
-      "deadline_label": "残り10日",
+      "proposals": 18,
+      "days_left": 9,
+      "deadline_label": "残り9日",
       "is_closed": false,
       "posted_at": "2026-12-31 10:12",
       "match_score": 88,
@@ -5931,34 +5958,6 @@
         "高単価5万+",
         "継続案件",
         "プロ編集ソフト"
-      ]
-    },
-    {
-      "id": "lc_vid_05",
-      "platform": "lancers",
-      "platform_name": "ランサーズ",
-      "title": "【Vyond / キャラクターアニメーション】研修・eラーニング講座用のアニメーション解説動画制作（全5本）",
-      "url": "https://www.lancers.jp/work/search/multimedia/movie?open=1&keyword=Vyond+%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
-      "description": "社内コンプライアンス研修向けのわかりやすいキャラクターアニメーション動画制作です。ナレーション音声と台本はご支給いたします。",
-      "category": "character_animation",
-      "subcategories": [
-        "character_animation",
-        "char_animation_prod",
-        "corporate_pr"
-      ],
-      "reward_type": "fixed",
-      "reward_min": 40000,
-      "reward_max": 75000,
-      "reward_label": "40,000円 〜 75,000円",
-      "is_unspecified": false,
-      "proposals": 3,
-      "days_left": 6,
-      "deadline_label": "残り6日",
-      "posted_at": "2026-12-31 20:58",
-      "match_score": 88,
-      "tags": [
-        "単価2万+",
-        "穴場(応募3件以下)"
       ]
     }
   ]
