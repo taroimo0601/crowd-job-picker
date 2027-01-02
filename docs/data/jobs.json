@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 05:41",
+  "updated_at": "2027-01-02 11:27",
   "total_count": 200,
   "auto_excluded_stats": {
     "closed_count": 89,
@@ -2408,7 +2408,7 @@
       "reward_max": 160000,
       "reward_label": "160,000円",
       "is_unspecified": false,
-      "proposals": 2,
+      "proposals": 3,
       "days_left": 13,
       "deadline_label": "残り13日",
       "is_closed": false,
@@ -5948,7 +5948,7 @@
       "reward_max": 165000,
       "reward_label": "150,000円 〜 165,000円",
       "is_unspecified": false,
-      "proposals": 18,
+      "proposals": 19,
       "days_left": 9,
       "deadline_label": "残り9日",
       "is_closed": false,
